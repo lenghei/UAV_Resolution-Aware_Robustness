@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "isolated_official_install": "flamapy-fw/fm/sat==2.6.0 from PyPI; separate fresh venv",
+  "twise_module_sha256": "69745f9dc29d106be5765670a6f74cd3e46716b0191ec2b9568782062e02ddd8",
+  "full_validation_identical": true,
+  "model_counts": {
+    "fm_env": 9,
+    "fm_det": 13,
+    "fm_joint": 117
+  },
+  "joint_pairwise_samples": 27,
+  "custom_twise_patch_required": false
+}

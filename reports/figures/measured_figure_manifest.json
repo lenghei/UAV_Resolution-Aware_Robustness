@@ -1,0 +1,33 @@
+{
+  "input_sha256": {
+    "measured_summary.csv": "48b249e0db1f9d7e728de8bb8b5466255a58d66272fcacb764d4692cd16f6fed",
+    "measured_metrics.csv.gz": "556a4b12c5083751ff1a536c10aba09be35cb8f30414b4ad8c99b45380ba7cdc",
+    "paired_effects.csv": "1086e0ccc2cecdfcd942b73731a6b08c995a9d3f9b8783c3e512e2b654a5637f",
+    "sampling_trials.csv": "41cdc9dc822cf0111c00be341e6614556332910bbadce2e3c12b001f3e0b979f",
+    "surrogate_holdout.csv": "60c120666b7029cebcee8ea31fab775ddcee76c61d8260a473dab497885500a2",
+    "failure_regions.csv": "050abf9444ef1245ac72092cae494f7b9731efa91bf21de604f71d4ce64945f2",
+    "component_effects.csv": "e7658364a45662b6b288763358ef5dcb1d306dfd3c6f8bd7f734370530a66565",
+    "component_source_metrics.json.gz": "edbc8c95d20a398f30a7dcfb64f7d4a2384445a36dd0429384dccc6e63d341a9",
+    "pixel_recall.csv": "771318a902723f53520bd55fdc4ed6a0003843b6cca6c5c31c707c95036dc365",
+    "pixel_bin_definition.json": "0b8cb2dfd13186c7fd9b08c5be29a5e92137d0f4b429acf3792243cd5e5d68b5"
+  },
+  "generator_sha256": "cf33e289ff5461b48b6490c5f05276fb2c8675fb601c8bb15c1a6f2e8a916d2a",
+  "figures": [
+    "measured_core_surfaces.png",
+    "measured_resolution_gain.png",
+    "measured_scale_gain.png",
+    "measured_accuracy_latency.png",
+    "measured_paired_effects.png",
+    "measured_sampling_comparison.png",
+    "measured_surrogate_holdout.png",
+    "measured_failure_regions.png",
+    "measured_component_ablation.png",
+    "measured_source_resolution_control.png",
+    "measured_effective_pixel_recall.png"
+  ],
+  "versions": {
+    "numpy": "2.4.6",
+    "matplotlib": "3.11.2"
+  },
+  "scope": "Actual rerun data; custom native10 metrics; historical data are separate"
+}

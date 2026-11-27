@@ -1,0 +1,56 @@
+{
+  "status": "complete",
+  "bootstrap_requested": 2000,
+  "training_started": false,
+  "artifacts": {
+    "absolute_bootstrap.csv.gz": {
+      "sha256": "e4b0bcff6cb470b2e343673c3b39d9f019ab7c2b25b1682e709766cac2eb6d1b",
+      "bytes": 1318142
+    },
+    "absolute_intervals.csv": {
+      "sha256": "3ff75528263034496bb0cf7a8cd4a31699ff5c5410ef8933e06b3f46c5880958",
+      "bytes": 6560
+    },
+    "configuration_scenarios.csv": {
+      "sha256": "dea6d1eb2b64c83c7ddd33391670345caf5c3c26842bf9bf1b398057e82ea8f9",
+      "bytes": 97006
+    },
+    "failure_regions.csv": {
+      "sha256": "050abf9444ef1245ac72092cae494f7b9731efa91bf21de604f71d4ce64945f2",
+      "bytes": 98059
+    },
+    "filename_prefix_proxy_bootstrap_indices.jsonl.gz": {
+      "sha256": "47a18f447722df3d52e212eeaa022cb8fc3d5f5943d1abece060b9ca2fd6b000",
+      "bytes": 435255
+    },
+    "grouped_metrics.csv.gz": {
+      "sha256": "a08e6bfad060c50b603f169e0534e74743c2831665e4d658cb49fc90e72db041",
+      "bytes": 39988
+    },
+    "group_roles.json": {
+      "sha256": "97bb1950d9ea53fc592956b47a4ecfb5a9dba39b87c1273fd67277ae75c28585",
+      "bytes": 358
+    },
+    "image_bootstrap_indices.jsonl.gz": {
+      "sha256": "0e4ae03097cc8c2da712adbdeb136a72c7ab074063c75883ee9e71504f090e0a",
+      "bytes": 1890473
+    },
+    "observed_pareto.csv": {
+      "sha256": "efddc84d73cd350df1625a85de7ffb6e224cea0f18055a46c81bbb45f6d9b46b",
+      "bytes": 13123
+    },
+    "paired_bootstrap.csv.gz": {
+      "sha256": "690d02164b818eda6c220bf7bb6b5508a87ffe078e4993bd8b68ea0f55ed4c7f",
+      "bytes": 402517
+    },
+    "paired_effects.csv": {
+      "sha256": "1086e0ccc2cecdfcd942b73731a6b08c995a9d3f9b8783c3e512e2b654a5637f",
+      "bytes": 3604
+    },
+    "started.json": {
+      "sha256": "23d6e14e488e6ff3af68f5d09ce16485bc4e98f66e86c65fffb1f0a573f9bb3d",
+      "bytes": 835
+    }
+  },
+  "scope": "descriptive full-val AP; measured grouped holdouts; primary paired AP intervals; external track separate"
+}

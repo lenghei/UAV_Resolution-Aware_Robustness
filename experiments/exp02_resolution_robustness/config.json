@@ -1,0 +1,52 @@
+{
+  "protocol": "uavres_native10_ignore_union_dense3000_train_quartiles_v1",
+  "dataset": "VisDrone2019-DET-val",
+  "size_bin_fit_split": "VisDrone2019-DET-train",
+  "seed": 42,
+  "precision": "FP32",
+  "batch": 1,
+  "confidence": 0.001,
+  "nms_iou": 0.7,
+  "multi_label_nms": true,
+  "prediction_cap_per_image": 3000,
+  "coco_match_cap_per_image_category": 3000,
+  "degraded_cells": 117,
+  "original_clean_controls": 13,
+  "pilot_images": 24,
+  "max_run_hours": 16,
+  "max_output_gib": 50,
+  "stop_temperature_c": 86,
+  "minimum_free_disk_gib": 20,
+  "training_allowed": false,
+  "primary_model": "yolo26s_finetuned",
+  "primary_comparisons": [
+    "AP(1280,CLEAN)-AP(640,CLEAN)",
+    "AP(1280,S3T3)-AP(640,S3T3)",
+    "[AP(1280,S3T3)-AP(640,S3T3)]-[AP(1280,CLEAN)-AP(640,CLEAN)]",
+    "AP(1280,S3T3)-AP(1280,S3T1)-AP(1280,S1T3)+AP(1280,S1T1)"
+  ],
+  "primary_metrics": ["all.map50_95", "tiny.map50_95"],
+  "bootstrap": {
+    "replicates": 2000,
+    "cost_probe_replicates": 100,
+    "seed": 42,
+    "unit": "paired original image; filename-prefix cluster sensitivity",
+    "method": "resample cached COCO image matches and recompute dataset AP",
+    "interval": "percentile 95%; exploratory comparisons separately labeled"
+  },
+  "recommendation_sensitivity_only": {
+    "clean_ap_retention": [0.5, 0.75, 0.9],
+    "latency_ms": [33.33, 50, 100],
+    "memory_gib": [4, 6],
+    "mission_requirement": "unknown; these are disclosed analysis scenarios, not validated application thresholds"
+  },
+  "limitations": [
+    "Validation data previously used for checkpoint selection",
+    "Filename prefix groups do not establish verified scene independence",
+    "One checkpoint per architecture/training setup; no causal architecture claim",
+    "External LEAF training and implementation differ",
+    "T3 bundles motion blur and additive noise",
+    "Native image resolution is observational; no altitude causality",
+    "Custom COCO-style evaluation is not official VisDrone evaluation"
+  ]
+}

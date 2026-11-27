@@ -98,7 +98,9 @@ def build(data, out):
         ax.set(xlabel='Inference size',ylabel=label,title='Engineering smoke only: two images, FP32, batch 1')
         ax.legend(fontsize=8);save(fig,name)
     source_hashes={n:hashlib.sha256((data/n).read_bytes()).hexdigest() for n in ['legacy_metrics.csv.gz','core_matrix.csv','smoke_measurements.csv']}
-    (out/'figure_manifest.json').write_text(json.dumps({'command':'python code/make_figures.py','source_sha256':source_hashes,'generator_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),'figures':outputs,'note':'Historical imports and engineering smoke are separate; no synthetic measurements.'},indent=2),encoding='utf-8')
+    from plot_measured import build_measured
+    outputs.extend(build_measured(data,out))
+    (out/'figure_manifest.json').write_text(json.dumps({'command':'python code/make_figures.py','source_sha256':source_hashes,'generator_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),'figures':outputs,'note':'Historical imports, engineering smoke and measured reruns are labeled separately; no synthetic measurements. See measured_figure_manifest.json for rerun figure inputs.'},indent=2),encoding='utf-8')
     return outputs
 
 

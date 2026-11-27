@@ -1,0 +1,41 @@
+[
+  {
+    "run": "20261127T135759441735Z",
+    "cell": "yolo26n_finetuned_640_S3T1",
+    "status": "cell_attempt_failed",
+    "error": "ValueError('Prediction coordinates/class/score validation failed')",
+    "images_finished": 183,
+    "config_sha256": "9fa7dc8a437d5e49ff8a0108c6f51f3ac82956244f3e809fbc3c24bad0544a99",
+    "counts_as_measured_result": false
+  },
+  {
+    "run": "20261127T135048693588Z",
+    "status": "aborted_by_controller_before_first_completed_cell",
+    "reason": "Core process was launched before the separate pilot cap check returned. Stopped after detecting this sequencing error. Partial predictions are preserved and excluded from results.",
+    "pilot_cap_hit_images": 32,
+    "completed_core_cells": 0,
+    "training_started": false
+  },
+  {
+    "run": "20261127T134017925632Z",
+    "status": "data_preparation_not_completed",
+    "started": {
+      "argv": [
+        "code\\prepare_experiment.py"
+      ],
+      "code_sha256": "e243a74473dac240fa98e15453bedd9f1d24f03b5cc99e7d4527988fbd509c42"
+    },
+    "counts_as_measured_result": false
+  },
+  {
+    "run": "20261127T134307484505Z",
+    "status": "data_preparation_not_completed",
+    "started": {
+      "argv": [
+        "code\\prepare_experiment.py"
+      ],
+      "code_sha256": "e243a74473dac240fa98e15453bedd9f1d24f03b5cc99e7d4527988fbd509c42"
+    },
+    "counts_as_measured_result": false
+  }
+]

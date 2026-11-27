@@ -1,0 +1,8 @@
+* text=auto
+*.py text eol=lf
+*.uvl text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+# Preserve published evidence bytes so SHA256 checks agree on Windows/Linux.
+/reports/** -text whitespace=cr-at-eol

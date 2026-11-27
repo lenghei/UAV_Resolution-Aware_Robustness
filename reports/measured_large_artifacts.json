@@ -1,0 +1,2605 @@
+{
+  "artifacts": [
+    {
+      "logical_path": "20261127T135759441735Z/leaf_yolo_n_external_640_CLEAN/matches.pkl.gz",
+      "bytes": 46759704,
+      "sha256": "d60941a42dfdb2f3bbda0a3a12b49048236534e3f03cdafc391f438afac6223b",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/leaf_yolo_n_external_640_CLEAN/predictions.jsonl.gz",
+      "bytes": 52829760,
+      "sha256": "031ecc194322514ec51c367ea369b785d7220db213aa3782b5940940484c3c92",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/leaf_yolo_n_external_640_S1T1/matches.pkl.gz",
+      "bytes": 46663765,
+      "sha256": "053b19431202d36bafa19f3ac467e7c1412c0ec3b8e2e1f3a82bdbd0fcc14ef4",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/leaf_yolo_n_external_640_S1T1/predictions.jsonl.gz",
+      "bytes": 52681189,
+      "sha256": "dfc341b98c32d52e44c63032deba0768080d9b93f2d1fc2c4fcb303f41b93d1c",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/leaf_yolo_n_external_640_S1T2/matches.pkl.gz",
+      "bytes": 41801923,
+      "sha256": "d6adb65d8fa16635a73f6c48625d71ee36fdd935a757c2de07691058a20f9fe8",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/leaf_yolo_n_external_640_S1T2/predictions.jsonl.gz",
+      "bytes": 45826222,
+      "sha256": "3925fefd5037905b4b2016c9ecb70fc0dfafdcedf18db85d75dccec05ef4bbc4",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/leaf_yolo_n_external_640_S1T3/matches.pkl.gz",
+      "bytes": 29030212,
+      "sha256": "2b3e11135959f8842f6ef30e1634d5f19c20f73848f22181eb923e950e6ffe38",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/leaf_yolo_n_external_640_S1T3/predictions.jsonl.gz",
+      "bytes": 31126271,
+      "sha256": "e14107c835a5d2250d007b44bb2babf33f6a5869c4e7b3afbef10390f3466476",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/leaf_yolo_n_external_640_S2T1/matches.pkl.gz",
+      "bytes": 48777709,
+      "sha256": "438350f310bacfd780315efcf3bdeb46e6a57bcd9daed24674ccfa48b80d309d",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/leaf_yolo_n_external_640_S2T1/predictions.jsonl.gz",
+      "bytes": 55102501,
+      "sha256": "25212eada01e33949b00c7d48046baf4b1fc04b9e8dd6518d920d3618adee8c2",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/leaf_yolo_n_external_640_S2T2/matches.pkl.gz",
+      "bytes": 44066907,
+      "sha256": "d72cac0805d89ef8f49dd9035993a42a6dce7ef4662bf152c034c7b7bbe7a5df",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/leaf_yolo_n_external_640_S2T2/predictions.jsonl.gz",
+      "bytes": 48303898,
+      "sha256": "6e90b04c9f8bd8dc90baa1dea9da57763ccfd1b997f31f2ae6c822db65447ea3",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/leaf_yolo_n_external_640_S2T3/matches.pkl.gz",
+      "bytes": 33528315,
+      "sha256": "9c82217fad523ff14f831602bd08ef92d9679468b977bcf7dccb5b39ba6ac5b5",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/leaf_yolo_n_external_640_S2T3/predictions.jsonl.gz",
+      "bytes": 36820621,
+      "sha256": "152ceb2003702a658606a998abdfccd0f264f4aae7fe738f54a093d575351374",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/leaf_yolo_n_external_640_S3T1/matches.pkl.gz",
+      "bytes": 46816860,
+      "sha256": "f7c3168664a5cf70fb918bf4b485f6dd0e024cc6cb8e60f2eea866cafcd2a3f7",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/leaf_yolo_n_external_640_S3T1/predictions.jsonl.gz",
+      "bytes": 52754182,
+      "sha256": "a045865a16522e827379343f2cd0fa5079ee7c59566ae23c9dd5c31db548870a",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/leaf_yolo_n_external_640_S3T2/matches.pkl.gz",
+      "bytes": 41384947,
+      "sha256": "8a43f23e24329b999ab1c2fa3040ee7d18ca0c480d17b5b43391e0ad176927e1",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/leaf_yolo_n_external_640_S3T2/predictions.jsonl.gz",
+      "bytes": 45014442,
+      "sha256": "9ff9eb04f6884eadc835e2c5538c472e46bf487e75b4f3b93dd03c9be22199f7",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/leaf_yolo_n_external_640_S3T3/matches.pkl.gz",
+      "bytes": 24146935,
+      "sha256": "39585a42951643a8a7bd67ed513a0cde9cbcd4c2d143718756f1f1d5605a4c74",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/leaf_yolo_n_external_640_S3T3/predictions.jsonl.gz",
+      "bytes": 25390199,
+      "sha256": "ce1bfc36c5b914d826c3e274bd23f4af3e976be92da8459a6c45b2ae7ffc1daa",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11n_finetuned_640_CLEAN/matches.pkl.gz",
+      "bytes": 37028215,
+      "sha256": "74b4b0c000354d5245880bd0dfe55334003dff53b96cd7b5353c12b5be9ac701",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11n_finetuned_640_CLEAN/predictions.jsonl.gz",
+      "bytes": 35073943,
+      "sha256": "f78a0e520dd1523195fc2c4d9b80898aaec3098c0ba43c64d777c17b38a1ee58",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11n_finetuned_640_S1T1/matches.pkl.gz",
+      "bytes": 36921620,
+      "sha256": "53f60e5216372050d36120aa94dcd35a3b84a796656b24b3d4d56a6ff9b44aa4",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11n_finetuned_640_S1T1/predictions.jsonl.gz",
+      "bytes": 34941470,
+      "sha256": "bc390837f0565193b133e57d9108c4bba7f0fc7daff4d5a08ea7a97680ebd643",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11n_finetuned_640_S1T2/matches.pkl.gz",
+      "bytes": 32136283,
+      "sha256": "2761bf9970ff13b4a5e7f841d9f51d48a29adc0ab92aa08c8d6277e15345f696",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11n_finetuned_640_S1T2/predictions.jsonl.gz",
+      "bytes": 29651331,
+      "sha256": "71112b2bdc6a121be3e66ad499c8739f19efcc06e11c437fdb39ffceb91a62b3",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11n_finetuned_640_S1T3/matches.pkl.gz",
+      "bytes": 21716030,
+      "sha256": "146381ad9cc67a38127706930fa2688328f58cdb18c418a99e2fb3a36d182f36",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11n_finetuned_640_S1T3/predictions.jsonl.gz",
+      "bytes": 19847396,
+      "sha256": "dd1e0ef73ce4a4f87542eae0b1a6565e0f1ed15aeda09f6d4fc5405167c9ec78",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11n_finetuned_640_S2T1/matches.pkl.gz",
+      "bytes": 41174933,
+      "sha256": "e1fdc40eb5997b0161572ec23ca2310c7af855fcd2da2e3873b309d8c0032db8",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11n_finetuned_640_S2T1/predictions.jsonl.gz",
+      "bytes": 39943225,
+      "sha256": "68c34fa724a93fa66a7f8465d350c7f2076bff732a00a66bfdda3ce64fc8a094",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11n_finetuned_640_S2T2/matches.pkl.gz",
+      "bytes": 38103771,
+      "sha256": "f061ef61b668b5a7385f8963a4c4182a9c04957b5a81313905d43fb800bbdb5b",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11n_finetuned_640_S2T2/predictions.jsonl.gz",
+      "bytes": 36832834,
+      "sha256": "93e23126e81b596446789a06db38d8f02357c0f175c8a1bb9f30a18becf43d3e",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11n_finetuned_640_S2T3/matches.pkl.gz",
+      "bytes": 29811609,
+      "sha256": "d6dc5d6cc6fa09bcd7c43393e20da907b23e322294ee3b6d60b7c2b72d4115ce",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11n_finetuned_640_S2T3/predictions.jsonl.gz",
+      "bytes": 29725458,
+      "sha256": "cdfad150bc3ae6ece0667f16bc9f6555e4d15c17724ce9618827d0e19c1d053b",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11n_finetuned_640_S3T1/matches.pkl.gz",
+      "bytes": 35145535,
+      "sha256": "dfbcdf9244df8cf620a8efd5d2dbe858495e844cc7e67d71941d7b6a2b415bd4",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11n_finetuned_640_S3T1/predictions.jsonl.gz",
+      "bytes": 33171169,
+      "sha256": "725a8af425ea5faeb58edbcc628cc372bc94cfb80b52bff91682f27b6bbccf33",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11n_finetuned_640_S3T2/matches.pkl.gz",
+      "bytes": 30406797,
+      "sha256": "9645ce933e4c345df25789c1084869d2f0f8b70781a01836d511890aa8b47b74",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11n_finetuned_640_S3T2/predictions.jsonl.gz",
+      "bytes": 27954079,
+      "sha256": "720c5bd559f9800edb5aa9790c664e5a0d9d65e0a1befe445fe68bf00601d062",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11n_finetuned_640_S3T3/matches.pkl.gz",
+      "bytes": 18449067,
+      "sha256": "20de62546d8d7cd4f65b04a76ec5419a08489c51d53bf2f317abc40af4f683f2",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11n_finetuned_640_S3T3/predictions.jsonl.gz",
+      "bytes": 16397604,
+      "sha256": "0272afd6b4a71e32dff304619b5aad2d8d61ff51e725bdf5f88858a5732b3f3f",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_1280_CLEAN/matches.pkl.gz",
+      "bytes": 32933135,
+      "sha256": "a979a69aaa5c1152ecba81ea570fe6036a648d6b31ce03878072361736221093",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_1280_CLEAN/predictions.jsonl.gz",
+      "bytes": 33010345,
+      "sha256": "d6c74041a27b128ccae70ea1f12aa20910b2ba79bc04009ed0900b8f11ce5547",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_1280_S1T1/matches.pkl.gz",
+      "bytes": 32804877,
+      "sha256": "0aed451b4883d706fe5caa5340b08b18d72717d3037fb6cd42149b7eb510bbb3",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_1280_S1T1/predictions.jsonl.gz",
+      "bytes": 32858851,
+      "sha256": "6dd57cd09e7488ee5dde4da8ffbfa5fc3e4d68b7a51ba05860e207d0fd0716ba",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_1280_S1T2/matches.pkl.gz",
+      "bytes": 28576701,
+      "sha256": "5f37c2de95499df3cc525ac49f6b18b737dca99f4a38b0903af06b2685a68dc3",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_1280_S1T2/predictions.jsonl.gz",
+      "bytes": 27104713,
+      "sha256": "50853c9001abb8aa41419cf235a79548c353e21e04e6e07af0e84826425fb12e",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_1280_S1T3/matches.pkl.gz",
+      "bytes": 14327886,
+      "sha256": "33788aa7c65c906695101ff49b9e6b96c3029cc3ea3161efabfed4a782f67e29",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_1280_S1T3/predictions.jsonl.gz",
+      "bytes": 12667787,
+      "sha256": "13df8d51c99626d5f5ec4b90716a41d43b81fd2884a8d2984b7a4547731d025d",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_1280_S2T1/matches.pkl.gz",
+      "bytes": 37118054,
+      "sha256": "f152a1f729c05d68b83abc05698e089c24f15a93a765f5bf196bae81c289a010",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_1280_S2T1/predictions.jsonl.gz",
+      "bytes": 37758839,
+      "sha256": "63945ff050dcc05867fc5f5a6091524a101e8ea62ef675338fec92b58718acf1",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_1280_S2T2/matches.pkl.gz",
+      "bytes": 33542646,
+      "sha256": "f62d74ece12bee7a22a8fa71a935fa702b07728549b0a47b6533aafa449b55cb",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_1280_S2T2/predictions.jsonl.gz",
+      "bytes": 33109707,
+      "sha256": "67a63ffc3358d9d36fcee69a0ab3addc6b7207b0f658c31d008606fa9b2a8178",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_1280_S2T3/matches.pkl.gz",
+      "bytes": 19834163,
+      "sha256": "5089aab4a673e38bef8dc00300c76d37542a7aba802c4667f43bfdf2a5bbff31",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_1280_S2T3/predictions.jsonl.gz",
+      "bytes": 19465517,
+      "sha256": "6b88aa3e9038995140c0c24a7d7fb0113668e4171b8e3d6729616e1246cee1a5",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_1280_S3T1/matches.pkl.gz",
+      "bytes": 29047856,
+      "sha256": "0f0c1239634338be925a9ba1ecb4c772d119ba489c42441ce61f4c30d2c3a0b1",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_1280_S3T1/predictions.jsonl.gz",
+      "bytes": 28046133,
+      "sha256": "1158e7c451186f4a5fc9acf3d6dc568e592302fec5eee5c6a96e7b0f0f98e3a7",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_1280_S3T2/matches.pkl.gz",
+      "bytes": 24586322,
+      "sha256": "b2665cb8439b470efcb5b1484b774c2cdacf0b195014899ae22353e004df0338",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_1280_S3T2/predictions.jsonl.gz",
+      "bytes": 22354909,
+      "sha256": "5edd961e7cbb212185ba82114dbae802bfdfb56370cd38c055ec93b3340255b7",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_1280_S3T3/matches.pkl.gz",
+      "bytes": 11068309,
+      "sha256": "03eb2437d712a74e3f9828cbafdb5c4f16fe3cdbe7d66f315c2e7567fe8977c3",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_1280_S3T3/predictions.jsonl.gz",
+      "bytes": 9445394,
+      "sha256": "6f79b38d02837ac8f6493d1b2cb221f7913c1bd5e3aada7d76a353d31fc279fe",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_640_CLEAN/matches.pkl.gz",
+      "bytes": 29835238,
+      "sha256": "841cb2e9c18ae9a8a8a8c6b51203e75f58012fbd2bd32b1183abba522d0562e5",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_640_CLEAN/predictions.jsonl.gz",
+      "bytes": 27220464,
+      "sha256": "46ec60cb93c4ef64de4a2c9f6fb346f9ea7dad331ff55c4eb800f943838301b4",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_640_S1T1/matches.pkl.gz",
+      "bytes": 29818957,
+      "sha256": "a046b5298bf6e69bf5575a98d42adeb0c8654d36c739f407daf5d3fd40e831b3",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_640_S1T1/predictions.jsonl.gz",
+      "bytes": 27191083,
+      "sha256": "7ff4c94e883be8bec8fb2216768f419b4bcb06be9709bdec45935a4ea0c018ec",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_640_S1T2/matches.pkl.gz",
+      "bytes": 25013279,
+      "sha256": "c0d6f4338907ca52d7e733a5863a90d01252225b730e68e970847e8b1e39be24",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_640_S1T2/predictions.jsonl.gz",
+      "bytes": 21769926,
+      "sha256": "301685ed8fd0f36813c60527f6a7da1d306a9cd904e167aa19e4baeaaad85d23",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_640_S1T3/matches.pkl.gz",
+      "bytes": 15140084,
+      "sha256": "6cdb3840c25762cccf0e1812015ed7a933a656dfd7f48c6e8b108a436e42d9d3",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_640_S1T3/predictions.jsonl.gz",
+      "bytes": 12716079,
+      "sha256": "44992660ad4c1d3ea0e273f26964cf40bd7e2032e95f8150f93d0d7ab3e2b675",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_640_S2T1/matches.pkl.gz",
+      "bytes": 32260192,
+      "sha256": "d3a18b32debb778c592bb6f83fb44ac14e0397653452ab9ea538d947e7c96c98",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_640_S2T1/predictions.jsonl.gz",
+      "bytes": 30113121,
+      "sha256": "6ddd90f48d6594f821fd973037868cd37a552a2adf0e36913a82761e427d86b9",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_640_S2T2/matches.pkl.gz",
+      "bytes": 26480384,
+      "sha256": "736d8cf7328c5aba4a6ce055bb476a685c41e8f400ba2a251401033de5b796cd",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_640_S2T2/predictions.jsonl.gz",
+      "bytes": 23793928,
+      "sha256": "2d6a6bdf04e8c8c303a64a5e259ab3741849b806dbd213a56e41c29fd80ec347",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_640_S2T3/matches.pkl.gz",
+      "bytes": 17110181,
+      "sha256": "75718cd87ae324a9c5d7b6a0daa3dc2865d7d912bd57c90e38cac516b2713ea4",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_640_S2T3/predictions.jsonl.gz",
+      "bytes": 15561312,
+      "sha256": "a360a9035d793061df6e64077de8b8cbce6e1883b30cf2109ae507b612655866",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_640_S3T1/matches.pkl.gz",
+      "bytes": 26648503,
+      "sha256": "792aed45fde02c7def04d00d64264d164ae5bfb0054a88e0b1e095e1a3cdf0bc",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_640_S3T1/predictions.jsonl.gz",
+      "bytes": 23814863,
+      "sha256": "61e69b215bec3be33c6b9c3d13bb98b4d99076f3afe9a6f17d6dca506cb783e8",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_640_S3T2/matches.pkl.gz",
+      "bytes": 22556206,
+      "sha256": "66980713b6c4fab631f5be533a21fd16e98c9127bbd314b4870462ef418edf01",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_640_S3T2/predictions.jsonl.gz",
+      "bytes": 19368504,
+      "sha256": "d32b2e32666dd38bf76cacbf89edc884da7866ebe6e2075b55b2c270a1c57344",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_640_S3T3/matches.pkl.gz",
+      "bytes": 12954121,
+      "sha256": "3aba4b353c1b1fd326e2c9c02017d7b02a662f4a63dc4a7d74e7fc66bd3729aa",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_640_S3T3/predictions.jsonl.gz",
+      "bytes": 10746086,
+      "sha256": "e7a5a8bc3438f4fa730c5b19ddc7563d3cb19a070a225222f499fe017bae54a2",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_960_CLEAN/matches.pkl.gz",
+      "bytes": 32018698,
+      "sha256": "281f085f232cb87e607e66883518245bba32320809a5f9aca7d57885245964df",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_960_CLEAN/predictions.jsonl.gz",
+      "bytes": 30808833,
+      "sha256": "8a9e5831a882c8ecc5d9b802817477a9c47cbf07b2dc4166b3d32d5f53f3483f",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_960_S1T1/matches.pkl.gz",
+      "bytes": 31917541,
+      "sha256": "41e3d4590e4039898fa43a9401cbce839d11496b436b20f077751848bf4b74e4",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_960_S1T1/predictions.jsonl.gz",
+      "bytes": 30688007,
+      "sha256": "53ee3e044b33d521430259494c22026c866d29910a2c77645a541544dfaee926",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_960_S1T2/matches.pkl.gz",
+      "bytes": 26477801,
+      "sha256": "14e50148377c33a3d8857107478f9a801d3fdcb248f778102671c695e7bb35bb",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_960_S1T2/predictions.jsonl.gz",
+      "bytes": 24048925,
+      "sha256": "fd6184d7bb290f0f739585d57493cba3149b0ccb2d5c91672ee8810cd6cfbeef",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_960_S1T3/matches.pkl.gz",
+      "bytes": 14126770,
+      "sha256": "97963d9e4f15f00357b00a8025bc42133d3a673abc9321988dabfc4a3b348c1c",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_960_S1T3/predictions.jsonl.gz",
+      "bytes": 12065790,
+      "sha256": "dd28cbc3b255d26568559decd2b4c3ed9eacf29d7f58aae6d6fa63b463bf05be",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_960_S2T1/matches.pkl.gz",
+      "bytes": 35574612,
+      "sha256": "f33a8c7952321346d790cf8118fb9b73faf04a5bfe4fe3c49f90ac9ff174c880",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_960_S2T1/predictions.jsonl.gz",
+      "bytes": 34929591,
+      "sha256": "65b194597487c8f151cf43cf885630656959530f65770aa6ef7bf400c17200ae",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_960_S2T2/matches.pkl.gz",
+      "bytes": 29608488,
+      "sha256": "40fecdb5fc906c14eb083b2a4101a6c1e14488e8fb87960f9d8d70391fd05f1d",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_960_S2T2/predictions.jsonl.gz",
+      "bytes": 27886486,
+      "sha256": "072987c7bb7338c321dc9048912530da53df6951fe63ca1bd6fcfd35fffa1d8c",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_960_S2T3/matches.pkl.gz",
+      "bytes": 17568777,
+      "sha256": "d115f4f0fe2139f95650b87b1987616b8b9fc877766b2c2587e27f2340111d1c",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_960_S2T3/predictions.jsonl.gz",
+      "bytes": 16425331,
+      "sha256": "62b444206c1ea1f94920b6d20d35f0d281b172b1814060a12477567924c878c6",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_960_S3T1/matches.pkl.gz",
+      "bytes": 28179435,
+      "sha256": "cf8f05ed0ef430d31976dbbe0c6b2cca0d4a80ab1bcf714ed643a4e0a9e20a6d",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_960_S3T1/predictions.jsonl.gz",
+      "bytes": 26277624,
+      "sha256": "1f81dc3684f3b4ba99fb603487c891fbd8c560041b6b661020164cf7da48c33b",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_960_S3T2/matches.pkl.gz",
+      "bytes": 23466998,
+      "sha256": "46fc740472ffb576d4521255be1f91cf9e2d2b176646c4a3733e0230881ab339",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_960_S3T2/predictions.jsonl.gz",
+      "bytes": 20708192,
+      "sha256": "14fe753e8a88613da1e1ba1352589b442f00e260e417d6a7cfdc5b98f7054978",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_960_S3T3/matches.pkl.gz",
+      "bytes": 11523359,
+      "sha256": "edcb613ee6127d6fdd2f43bcb63f153d39ac0adcfa90b79a8f49a63976b2e79e",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo11s_finetuned_960_S3T3/predictions.jsonl.gz",
+      "bytes": 9580659,
+      "sha256": "3eec668291a0fcf6ca3cdba23da0cdd7bae75fce5a3851cffa880c8a87ef0e45",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26n_finetuned_640_CLEAN/matches.pkl.gz",
+      "bytes": 34671825,
+      "sha256": "381224adfcc7b3b2b3a968e4cb365fba912d20e03aacf05c77df2b77a4737829",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26n_finetuned_640_CLEAN/predictions.jsonl.gz",
+      "bytes": 32642414,
+      "sha256": "a1331e139edeadd1a13ed86b0194d19f3d87d1ebba8bb86f77f4337f7f06321d",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26n_finetuned_640_S1T1/matches.pkl.gz",
+      "bytes": 34575308,
+      "sha256": "9175da09612acbf5af58b6ff1fd678df096f45e4650af6bb6e67870d62faf4d4",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26n_finetuned_640_S1T1/predictions.jsonl.gz",
+      "bytes": 32539667,
+      "sha256": "2127093402b0c2f013d86708e31511993155e2f1344193235d9310aa49b7581a",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26n_finetuned_640_S1T2/matches.pkl.gz",
+      "bytes": 30494756,
+      "sha256": "56e2576b9c5fab79cac431c972e2cec24a2a5369d3415a7ba8b6e8d94320f43e",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26n_finetuned_640_S1T2/predictions.jsonl.gz",
+      "bytes": 28053139,
+      "sha256": "9417d6144ab5502a5f2a689451056656b4d88c3cae3183e3c1ef2ede9ae64d2e",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26n_finetuned_640_S1T3/matches.pkl.gz",
+      "bytes": 20748582,
+      "sha256": "d81287f24c3d34906436620022f79f59568c243cb5f1abd25858ba811f13de91",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26n_finetuned_640_S1T3/predictions.jsonl.gz",
+      "bytes": 18918140,
+      "sha256": "69c06783b3725e7c73116081e00ecf3388588ebc743b5ffe8de17a60342e35d1",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26n_finetuned_640_S2T1/matches.pkl.gz",
+      "bytes": 39304055,
+      "sha256": "163411ee9bb910c0e3619c7dbd3c0cc2e474f99a578c6c3f2a0d838e3b700d91",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26n_finetuned_640_S2T1/predictions.jsonl.gz",
+      "bytes": 38188480,
+      "sha256": "c7263af111b4a3f25354216a4d0188ea178eadf0c00c08b67eccb2da96c722f5",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26n_finetuned_640_S2T2/matches.pkl.gz",
+      "bytes": 36786470,
+      "sha256": "f586f1cc0e9b7ea69c1535c88d15cb861b802ccdf7075b9f1fde49b9e1f037bc",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26n_finetuned_640_S2T2/predictions.jsonl.gz",
+      "bytes": 35729286,
+      "sha256": "a64fe32f7b996764a378d2a9816f86d7fc7fc6685383f7633d2374c63fd8c55f",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26n_finetuned_640_S2T3/matches.pkl.gz",
+      "bytes": 30580539,
+      "sha256": "3527dd16312b3e99ff220b54df62f036273b152e5c89bd9cc60e0888ab60e53b",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26n_finetuned_640_S2T3/predictions.jsonl.gz",
+      "bytes": 31354455,
+      "sha256": "142c6111c93f420afccc955d12c225bb5342f488d15b6a622b1f98ac06e338aa",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26n_finetuned_640_S3T1_attempt_165117542193/matches.pkl.gz",
+      "bytes": 31538871,
+      "sha256": "c8e72d9d6c6c149856fecbe4f6869dc554ef511f45b0cac1b82788a604e4a17d",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26n_finetuned_640_S3T1_attempt_165117542193/predictions.jsonl.gz",
+      "bytes": 29053744,
+      "sha256": "d8f7a5f7399dfa7b28f31b084facdeaf3a8a131e9176554af767d6d467aae0c6",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26n_finetuned_640_S3T2/matches.pkl.gz",
+      "bytes": 27166754,
+      "sha256": "d6b5c5c883f34190d5722790ed982096ccec3a78593a8cdae2b27ada3f3c5f19",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26n_finetuned_640_S3T2/predictions.jsonl.gz",
+      "bytes": 24314389,
+      "sha256": "adb9a9d7cd31c2f0ecb4d1013459f637255915ff4af931c1a7dcaf5fad7219e0",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26n_finetuned_640_S3T3/matches.pkl.gz",
+      "bytes": 16265145,
+      "sha256": "33ee75bd03d6f7a4fd48196a0fa2a3731a0222f951c1e81ca07186bc702beadc",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26n_finetuned_640_S3T3/predictions.jsonl.gz",
+      "bytes": 14296778,
+      "sha256": "09e5b269340093e23f53725b50b1c3c7e085233ab0fb2fe3df7e472ba7653acc",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_1280_CLEAN/matches.pkl.gz",
+      "bytes": 30194920,
+      "sha256": "43b4efdc0665626b7e57e38701b8f7fe57a38ffdd8be1ac9e642313346f4cfc7",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_1280_CLEAN/predictions.jsonl.gz",
+      "bytes": 29560720,
+      "sha256": "76e72d0e7c4fc2ad5694a23bd4fcac0b3d25278e4fb52266eb3f74340c7b45d6",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_1280_S1T1/matches.pkl.gz",
+      "bytes": 30125377,
+      "sha256": "90de2ea268de5c55aa598625faed1a8fbbccd84ecbadb276323e56b0954b9d9e",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_1280_S1T1/predictions.jsonl.gz",
+      "bytes": 29464851,
+      "sha256": "bd56b27b64aeb838f02cb63b71b8f3d2133a34d75d11b552bb36050203ab3739",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_1280_S1T2/matches.pkl.gz",
+      "bytes": 25793866,
+      "sha256": "6ce200f697ed3fdb917687a30a25fe874c45c44392c567627eed097c0f305bd5",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_1280_S1T2/predictions.jsonl.gz",
+      "bytes": 23775445,
+      "sha256": "7e9f467c9e9975415156d3b05f7dfb0ff2c4fb366cbf6f0c6eb17ad02251ebb1",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_1280_S1T3/matches.pkl.gz",
+      "bytes": 16338674,
+      "sha256": "041f9663168f227329c3d375ea7779da0a37ba6b48b45662bb56be4d31672d9b",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_1280_S1T3/predictions.jsonl.gz",
+      "bytes": 15046055,
+      "sha256": "010c7197a637812b7275a6b5f774c536dbfc55da911466fe90a8a9c300053ca8",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_1280_S2T1/matches.pkl.gz",
+      "bytes": 34982000,
+      "sha256": "4e4a01831b5a63461098bc8e183df7636160b8192198d0e1ee48b4fc4bb3fb2d",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_1280_S2T1/predictions.jsonl.gz",
+      "bytes": 35248287,
+      "sha256": "21d81aaa372c36cb21cad832d1b5f5389fb02e8585ed5b42816596d90c40ae45",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_1280_S2T2/matches.pkl.gz",
+      "bytes": 31121567,
+      "sha256": "eaca822a6a7748d66e46dcb716b4f2b5737ee22fae704c572122e7a17c1e00e7",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_1280_S2T2/predictions.jsonl.gz",
+      "bytes": 30339459,
+      "sha256": "01213448a1a593b53d79449f8e1496e8c330454187c7696bf96191759176b774",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_1280_S2T3/matches.pkl.gz",
+      "bytes": 25507130,
+      "sha256": "cb8678464be9a57af515907157512c186aa470ca0f8e13bdc8f6530d3d6953fe",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_1280_S2T3/predictions.jsonl.gz",
+      "bytes": 26241766,
+      "sha256": "e1182bb98b45486c08d5fdaa3a196c479f7e2328299fc0da544de53612b624fd",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_1280_S3T1/matches.pkl.gz",
+      "bytes": 26414470,
+      "sha256": "6bfd986e1c321d9013e293de7578115f8b6e06c10e40f6d7030a5643817b7c4f",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_1280_S3T1/predictions.jsonl.gz",
+      "bytes": 24802485,
+      "sha256": "945351555ddbcfbf5ef3a64a466a60407e55f48d2c72f22bfd13d875a202f2e1",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_1280_S3T2/matches.pkl.gz",
+      "bytes": 21788418,
+      "sha256": "96eeab4d78c493e8e5aca9f03b91ad79232dec89c53a32413bf43f59fa707f41",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_1280_S3T2/predictions.jsonl.gz",
+      "bytes": 18919005,
+      "sha256": "6ad152987a5ec57cca5d08e874b1826bd5784f52eb5cfff952e9134791a11df9",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_1280_S3T3/matches.pkl.gz",
+      "bytes": 9679516,
+      "sha256": "ff36ee875ece17830631f310f2e630a92466d7b5a901183ca6d6726b783ca1b5",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_1280_S3T3/predictions.jsonl.gz",
+      "bytes": 8028546,
+      "sha256": "1fc7b8f2c45a5dbe4ddc9edcf20561fddd8847fe6bad7fad25f301c031cb893c",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_640_CLEAN/matches.pkl.gz",
+      "bytes": 27899587,
+      "sha256": "d6b9cea6ad17f8e5d245d11785c75c05e58dd288706d44583e95fc59f5997b96",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_640_CLEAN/predictions.jsonl.gz",
+      "bytes": 24921610,
+      "sha256": "6484d9c224a0f72217cab358728e09383c7a8dea47cfc2ae33eb4aa07f8fe7a2",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_640_S1T1/matches.pkl.gz",
+      "bytes": 27828139,
+      "sha256": "b5c03ba51af01c12425e01c12ca5225b578c9a4dc0e592919ec0a7e8ff113e27",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_640_S1T1/predictions.jsonl.gz",
+      "bytes": 24829529,
+      "sha256": "d811461ed0a6af6d3d2f96bd76fec1b91fa27423ee83d5de927212f15ae07d5b",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_640_S1T2/matches.pkl.gz",
+      "bytes": 23263173,
+      "sha256": "6f10832f56d9156f5205aa2b5326cff8b01c20225407e8fce8fe03f89f2be1b9",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_640_S1T2/predictions.jsonl.gz",
+      "bytes": 19775598,
+      "sha256": "ded4c2f36ee5049c8f5d8730bffee43df857da1b8fadd0af8aa118a511dd2630",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_640_S1T3/matches.pkl.gz",
+      "bytes": 14765083,
+      "sha256": "55da76f1ff40a1fd48ff41bc88ae3110b9651915ffdf48146891df13a081e4c1",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_640_S1T3/predictions.jsonl.gz",
+      "bytes": 12351326,
+      "sha256": "3bad376b7b3b815ac609d38cd5108227a48ae974bfa01b7cd99b8bd91ecb28b3",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_640_S2T1/matches.pkl.gz",
+      "bytes": 29934198,
+      "sha256": "3bf4dff88a041f0d53e697550b88c5509bf75f4de00c42a25b2bd410879c2185",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_640_S2T1/predictions.jsonl.gz",
+      "bytes": 27440103,
+      "sha256": "3411301797cad4ef7a67c681dc8f10a010b4d6cca445ba236b4c155d9aa898d6",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_640_S2T2/matches.pkl.gz",
+      "bytes": 24836982,
+      "sha256": "05c2dd617dc64c01e06fb36d48923ed366b4cd5d98e27ec9211132b3abfb5046",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_640_S2T2/predictions.jsonl.gz",
+      "bytes": 21927442,
+      "sha256": "ea4abbdef4b2bdef3c3126e07e80b3753d7f23407011430bb78ba8efd6a74ccf",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_640_S2T3/matches.pkl.gz",
+      "bytes": 17446073,
+      "sha256": "f694da0db9004cecad1eead22a5580ef258066ba1bb8c927312c491b19d96bab",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_640_S2T3/predictions.jsonl.gz",
+      "bytes": 15887992,
+      "sha256": "da595be2fa4e1d65a25ceda41b91b9b9ed38b74a6bc7432400b114134e6bf533",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_640_S3T1/matches.pkl.gz",
+      "bytes": 24925006,
+      "sha256": "5f9ed5194b55a6d6a2e0b178a48a860ebda9a5a2c818d620061a92f2adf94921",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_640_S3T1/predictions.jsonl.gz",
+      "bytes": 21717045,
+      "sha256": "26ac04103c13d4425ef91498a62ea05cc12469e3f7e0d0e655dfa26344204ded",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_640_S3T2/matches.pkl.gz",
+      "bytes": 20668258,
+      "sha256": "50c7367979b443c802597d37040b614f502dc2d602a69abf45e8e9a1dbe81302",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_640_S3T2/predictions.jsonl.gz",
+      "bytes": 17020796,
+      "sha256": "048e9910fc99b484aa72c636fd5020d752c79d42016773764b574869ecb33935",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_640_S3T3/matches.pkl.gz",
+      "bytes": 11173877,
+      "sha256": "35eca1cf4c7ca482153eb586c8f3143e2d12e4d84c90431b113b84fa2d1532dc",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_640_S3T3/predictions.jsonl.gz",
+      "bytes": 8768147,
+      "sha256": "8b40506636dbe3911409b94c1da2e09d64bef3dbf75dffdd6d82bcf9165d9804",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_960_CLEAN/matches.pkl.gz",
+      "bytes": 29668897,
+      "sha256": "3863e540f65aede244b31e38c71cb0f8b2a50ec271dee3a2d0ce643d9e9e0c74",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_960_CLEAN/predictions.jsonl.gz",
+      "bytes": 27978446,
+      "sha256": "7df2cfee3914a2d9376507f7caee998d32bc2795b39ad97bcc516bc649c9f2fd",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_960_S1T1/matches.pkl.gz",
+      "bytes": 29562184,
+      "sha256": "6c05f48422cf3cc3ce96813a37d4d35544cf108811e776d50d6da8fc24ffff89",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_960_S1T1/predictions.jsonl.gz",
+      "bytes": 27855681,
+      "sha256": "ee2d44b3beb3a1de1f69779b755f1afc36945e39e3fd6791fd4c8590567d60c3",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_960_S1T2/matches.pkl.gz",
+      "bytes": 24281688,
+      "sha256": "cea081a3ca6c3fe29f2f935eaf293e0ab85bc9a7045a8826b55e120b153b1301",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_960_S1T2/predictions.jsonl.gz",
+      "bytes": 21473014,
+      "sha256": "317e52404541bf78004fa44620ee1e8b1df9376b95debc410c1b527e81634bef",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_960_S1T3/matches.pkl.gz",
+      "bytes": 14848511,
+      "sha256": "fff6501969f6112b73bc44fa2544039ccc8abf2d8c34d4acdcb862cfe8b85ced",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_960_S1T3/predictions.jsonl.gz",
+      "bytes": 13099978,
+      "sha256": "f6ea97d64cc25b57faef81356180f1ddcaab3ed0f9ad5eca80b581c044d7aea7",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_960_S2T1/matches.pkl.gz",
+      "bytes": 33159699,
+      "sha256": "82f3c7c1a929c5f54b0e26fb291008d92b07005c35151396cde6c415267c269b",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_960_S2T1/predictions.jsonl.gz",
+      "bytes": 32173529,
+      "sha256": "6a73e3b634e2c23ba7cd5ab4e826b029b9e560432f313605403169b8d6594389",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_960_S2T2/matches.pkl.gz",
+      "bytes": 27692609,
+      "sha256": "d89d580f7d625a0a47ca672e8f7aca579bd9c466a35fe526469159faf026ecd7",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_960_S2T2/predictions.jsonl.gz",
+      "bytes": 25725263,
+      "sha256": "adfe4076cc35b72d746bda64e61ba001d4de0b8e9396cae196559b2ea0466031",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_960_S2T3/matches.pkl.gz",
+      "bytes": 20531018,
+      "sha256": "ac81e908fd4295dd4d4b768312c5b53ec4436c42f4cacd6959010bfe1ddc59cf",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_960_S2T3/predictions.jsonl.gz",
+      "bytes": 20019282,
+      "sha256": "b8c7bb1d825e1fca19a4653909439b36867ad9b689aac0e6055b77dd0c4f1679",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_960_S3T1/matches.pkl.gz",
+      "bytes": 26085614,
+      "sha256": "7ab8b83f46120a7212d8e2d033c76b3a752095a8d46fb96609160939f610bae9",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_960_S3T1/predictions.jsonl.gz",
+      "bytes": 23719316,
+      "sha256": "b9deb5bbcb625ed58591df5ce5df952c6cb37131ad61efe32ccdf8ab0dfbd3b0",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_960_S3T2/matches.pkl.gz",
+      "bytes": 21120029,
+      "sha256": "be6612b0681a08a8778621134282bae8fc113e6b237a52c6f23ff8ad78f6933d",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_960_S3T2/predictions.jsonl.gz",
+      "bytes": 17788237,
+      "sha256": "5b4e9d7b9f14a091d0cf39999c31a885bac23a3556c924a0468f41648270da20",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_960_S3T3/matches.pkl.gz",
+      "bytes": 10180668,
+      "sha256": "80ab0043b26e73a7b364292f2a38bb4bed125ae27966599a35eb72ce9e64fcb0",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolo26s_finetuned_960_S3T3/predictions.jsonl.gz",
+      "bytes": 8224265,
+      "sha256": "ca4fb942c547dbcb2d687ffe793ede1395f2aa1f98638554a755357d5375a87f",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8n_finetuned_640_CLEAN/matches.pkl.gz",
+      "bytes": 36547649,
+      "sha256": "34324ee7156b354adf931aa3d134f5b150bb66b7569a980d38b3ed40b57a7b39",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8n_finetuned_640_CLEAN/predictions.jsonl.gz",
+      "bytes": 34590216,
+      "sha256": "d492086b89c1c12681b22a00388fc0995d54ca593bb1d7b754af665c0070608e",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8n_finetuned_640_S1T1/matches.pkl.gz",
+      "bytes": 36431699,
+      "sha256": "18d7bae52a3fedfd5e76092ba9098467b2b1dd745f8efead6367ad3b930d27c3",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8n_finetuned_640_S1T1/predictions.jsonl.gz",
+      "bytes": 34423879,
+      "sha256": "d5c5977f9830b0500bc9d2977570a1ed6de8d30e174a5e0ec22a1914246a3753",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8n_finetuned_640_S1T2/matches.pkl.gz",
+      "bytes": 31492282,
+      "sha256": "a9c47ea8ea33a7c026c884d519b51f1def1755013e1980fade9d94c7f97aa757",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8n_finetuned_640_S1T2/predictions.jsonl.gz",
+      "bytes": 28980014,
+      "sha256": "db4c8726a9b65d2582c2cb31cc72ee149a0b17cf1012c75f515fc23a12b3a567",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8n_finetuned_640_S1T3/matches.pkl.gz",
+      "bytes": 20513475,
+      "sha256": "ab4299646bd6cb405f3d4385fe94a14a2ec80fbef7dc45d2adf71ec8ee74f71e",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8n_finetuned_640_S1T3/predictions.jsonl.gz",
+      "bytes": 18588936,
+      "sha256": "81aaf1b7e2543a93d302efeb2d0ebc2eed531d4234bee72a7555626f8fe8c963",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8n_finetuned_640_S2T1/matches.pkl.gz",
+      "bytes": 41008040,
+      "sha256": "a0f6b88d96e97bbcb64ccd53b2303ee19b3dae2acf08284a348eaac8549a57c0",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8n_finetuned_640_S2T1/predictions.jsonl.gz",
+      "bytes": 39976612,
+      "sha256": "27edb393aaf32750522be144b8a55b2a49952acfc007f01b53cd72fac1f9433b",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8n_finetuned_640_S2T2/matches.pkl.gz",
+      "bytes": 37527399,
+      "sha256": "5d75e1dfd13c1460525a3da5995f7d3199c683069feb6a9444a096e1638432b4",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8n_finetuned_640_S2T2/predictions.jsonl.gz",
+      "bytes": 36478994,
+      "sha256": "2d85365d2cfd3c7a63025b95f07cd17fb326c7fb2fa6b28b02cc911fc5d8b917",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8n_finetuned_640_S2T3/matches.pkl.gz",
+      "bytes": 26608334,
+      "sha256": "e01c215d9d924da664a74d1933422b14879ae8417e73696c6a257bb74e1eb17a",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8n_finetuned_640_S2T3/predictions.jsonl.gz",
+      "bytes": 26411274,
+      "sha256": "70732cef89c1628db82c7592a9c26991eb10dad3abd1da48854cc588c2315b37",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8n_finetuned_640_S3T1/matches.pkl.gz",
+      "bytes": 34688159,
+      "sha256": "3f6525f0b663fa3bf495a12214f35f6641504d4c300bc5193e886fa43a6d066d",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8n_finetuned_640_S3T1/predictions.jsonl.gz",
+      "bytes": 32795381,
+      "sha256": "8b45f324c576a639abb20490c980dbb97209e7fb78bd0655b489fa14e7109c2e",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8n_finetuned_640_S3T2/matches.pkl.gz",
+      "bytes": 29636756,
+      "sha256": "067526851da94415dee24ae5bd0e2bf66ea6823b05023c3a928f645e062c9292",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8n_finetuned_640_S3T2/predictions.jsonl.gz",
+      "bytes": 27232374,
+      "sha256": "41917dd425391520f4d8813aa6c8dda1e48d6fa5f862898b6fddffccbc1673ea",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8n_finetuned_640_S3T3/matches.pkl.gz",
+      "bytes": 17820722,
+      "sha256": "1d3fb92db38043a20a13e69ee1c78b2cfef175e32ec3fbe792fd5471f92a255b",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8n_finetuned_640_S3T3/predictions.jsonl.gz",
+      "bytes": 15906573,
+      "sha256": "de9fbc5edb452eb05b94621c48138c96a8c99266ceef723c14cc805df0d1f0e7",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_1280_CLEAN/matches.pkl.gz",
+      "bytes": 31285529,
+      "sha256": "abfd50d7f79d85ce5a8727fe61a72881f7fd5163b82e3bbf8fc123845012e547",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_1280_CLEAN/predictions.jsonl.gz",
+      "bytes": 30697412,
+      "sha256": "a509a06f0b00cf3b577dbb4fae3f16bec1a06c224f8c8014837f2d2028009a3a",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_1280_S1T1/matches.pkl.gz",
+      "bytes": 31172526,
+      "sha256": "ce69a604d3b80fc3a76c6b2d120e91cfb93a58ea3ef3aeca3ac32ae170afef0a",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_1280_S1T1/predictions.jsonl.gz",
+      "bytes": 30554320,
+      "sha256": "cdeab742638884d9b05d3f5828ef3de5d55b07fec24e55dd450e4fdc2286a0f3",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_1280_S1T2/matches.pkl.gz",
+      "bytes": 26505214,
+      "sha256": "8988fabf709717e72844d549b4d415be57148c8f12b769f89aedbcbe9d32c233",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_1280_S1T2/predictions.jsonl.gz",
+      "bytes": 24534756,
+      "sha256": "665972a0493d7679b1f9b346586f2f69f54f276d244cf50da3e3a48a115f9949",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_1280_S1T3/matches.pkl.gz",
+      "bytes": 14568055,
+      "sha256": "2341ffcfe54e972d7abb95d29377c1d69f20147450f3c9a92c0b409808663c9e",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_1280_S1T3/predictions.jsonl.gz",
+      "bytes": 12876641,
+      "sha256": "ce80cda1fd1e3d9931c69c5f4a20e0afb9573ff29c6436a1029a291008cb1674",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_1280_S2T1/matches.pkl.gz",
+      "bytes": 35694276,
+      "sha256": "127a6b855bc5d60a66cfbb659bed90b509585d7c2aa35d05aa6a6bada56d018d",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_1280_S2T1/predictions.jsonl.gz",
+      "bytes": 35622714,
+      "sha256": "dc135a1954d67c1556d755cb8ce94b372b80a4fc8dbaa7512fdde7bdda8ee5f5",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_1280_S2T2/matches.pkl.gz",
+      "bytes": 32690980,
+      "sha256": "14522627e6371bc780626ab3a0ce2eba54a1f7886aeb1e28fec6faf9c35a6b0b",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_1280_S2T2/predictions.jsonl.gz",
+      "bytes": 32135600,
+      "sha256": "dad64ce97e018fa302239ef191988b2ab71be1b9847c13f37e371b0c20a9729c",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_1280_S2T3/matches.pkl.gz",
+      "bytes": 21790102,
+      "sha256": "38250ffd67477306b6654d7351d7666527f514d74e6fa62438774150a2f1a866",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_1280_S2T3/predictions.jsonl.gz",
+      "bytes": 21647827,
+      "sha256": "cf32bb7120053ba2009bb1ba1f0a1b8b3624c8af8150e05eb97747a56f3f2b6c",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_1280_S3T1/matches.pkl.gz",
+      "bytes": 27595501,
+      "sha256": "8eb563d1e5277088ddebca8d9f12b70438cdbeace88d06fd9e503b15e93598c9",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_1280_S3T1/predictions.jsonl.gz",
+      "bytes": 26081779,
+      "sha256": "0c987dfa3df01183af4e42e5adc57dcc4a0bee464620928f10f4e41221e07bda",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_1280_S3T2/matches.pkl.gz",
+      "bytes": 22611295,
+      "sha256": "f1980816f1d1455925121c7ea7da97c18eafc2f851a5795c809914c894ab6dc0",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_1280_S3T2/predictions.jsonl.gz",
+      "bytes": 19894820,
+      "sha256": "bd7646bab70ef033b39c867c2c2ea303b5050799fcb636c1bd3afcdd2e364bbf",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_1280_S3T3/matches.pkl.gz",
+      "bytes": 9808927,
+      "sha256": "a893f9a85febe6b47a07d3ef00df9813792889c123fb3eb97ff27a935629d8b1",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_1280_S3T3/predictions.jsonl.gz",
+      "bytes": 8062864,
+      "sha256": "bf2f92e2f38fc0c200ac3dc5c2f101168a9ed5285354de026328b889f0a9fa2e",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_640_CLEAN/matches.pkl.gz",
+      "bytes": 28093361,
+      "sha256": "348a270911b5c64d5c683895d32aca169e33aef2aeff89799e8989b4f0b36322",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_640_CLEAN/predictions.jsonl.gz",
+      "bytes": 24992913,
+      "sha256": "e7a8fed5296123774d76c81e0388cf4257e26740d14522d177a15c524b2207ed",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_640_S1T1/matches.pkl.gz",
+      "bytes": 28029483,
+      "sha256": "8d13afd6a7e7f5098f2d3682e2ca6723de957c33237262aaf543d8d08f5754cb",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_640_S1T1/predictions.jsonl.gz",
+      "bytes": 24942390,
+      "sha256": "867904385fd2c0c3fc595113eb14314969c022f5f260c06cda794d6406bca592",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_640_S1T2/matches.pkl.gz",
+      "bytes": 23204197,
+      "sha256": "3383fa0b34d53bebcbddf60f1aacbe9169a9f88027fb688f17839102b39fe79a",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_640_S1T2/predictions.jsonl.gz",
+      "bytes": 19678644,
+      "sha256": "daac5456b5c5fb2a86000026dcfcfc08a40f810db07c030e5edb9fc7055b02f3",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_640_S1T3/matches.pkl.gz",
+      "bytes": 14012088,
+      "sha256": "bf7a7cbd3d5bc41f97a5e6c691e013400ce7d8484711e64df751e19cc0ba3bcb",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_640_S1T3/predictions.jsonl.gz",
+      "bytes": 11525669,
+      "sha256": "3a5c21ca57ac32f48c7a82883129390e117adf9fb94939ae1da9685abc8d8484",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_640_S2T1/matches.pkl.gz",
+      "bytes": 28868911,
+      "sha256": "7782b81f35b83becf6e01419c86ff27fad358893135b0d325f224df757e9f3cf",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_640_S2T1/predictions.jsonl.gz",
+      "bytes": 25948778,
+      "sha256": "30f06b0c647782768004f4681414e7386bcfdfe60f73dbda91c61c46c0cb05f5",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_640_S2T2/matches.pkl.gz",
+      "bytes": 24228049,
+      "sha256": "8785f90a0ca28133ed2905ea765d9f7c83f727a74a58a2c38f462f7a5b04d426",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_640_S2T2/predictions.jsonl.gz",
+      "bytes": 21215102,
+      "sha256": "8bb0be854ac647fe3bd0787dd62ff7c3be4174073c95f3416460e911fc2fce81",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_640_S2T3/matches.pkl.gz",
+      "bytes": 16604252,
+      "sha256": "d342072bf4dbdb0654073acf2b226df796aaba1c3ceaa7e7b05a88a065329bdf",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_640_S2T3/predictions.jsonl.gz",
+      "bytes": 15199993,
+      "sha256": "4f89f1c0c8f23f2f091e8fe112319b5ff4ece004745d7176fb2b90a9482f998f",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_640_S3T1/matches.pkl.gz",
+      "bytes": 25456381,
+      "sha256": "ac50773d11a2d2ab2c5b4b59840ec294c2fbca6a55cdffd6ba49ed0b41fff3f8",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_640_S3T1/predictions.jsonl.gz",
+      "bytes": 22236981,
+      "sha256": "9b448c3ec458f3662ae8cae1075f33c7e883cdc6a83f79ed9789a75b0557221f",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_640_S3T2/matches.pkl.gz",
+      "bytes": 20849367,
+      "sha256": "b665e57abf92a71ac95ea1ff57ca9dff7127dab311091f9d8d32331895b5b5d6",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_640_S3T2/predictions.jsonl.gz",
+      "bytes": 17320915,
+      "sha256": "d7d8d1ea94a3ca3628ef024f0cec290cd235dd9b85b8c148f1ebb95d183067be",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_640_S3T3/matches.pkl.gz",
+      "bytes": 11094849,
+      "sha256": "e9255aa41bcc65ebcde4b4d18df38cf4066374148cd8abeb1ee7c52a66917693",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_640_S3T3/predictions.jsonl.gz",
+      "bytes": 8705262,
+      "sha256": "e27149013a43947f0fb272ef97f8cdff936ea55cbed1961a6b8510f0be5dc78a",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_960_CLEAN/matches.pkl.gz",
+      "bytes": 30684632,
+      "sha256": "cac9ae0a3994d4cf99d06eb30832e80a9e49680e7ce331b35e4f8821f23bd867",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_960_CLEAN/predictions.jsonl.gz",
+      "bytes": 28962604,
+      "sha256": "a17060955e209556b7d58045924a83d373019968c7adde49d68d91bc6213e863",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_960_S1T1/matches.pkl.gz",
+      "bytes": 30608819,
+      "sha256": "94c8728d6fb8bd031fb9a7b1d02b1914cd659a7dd9f4f88ef7dcb66ea426d6ff",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_960_S1T1/predictions.jsonl.gz",
+      "bytes": 28853504,
+      "sha256": "cb0bf3c09e8b0dc8f0f66540a716289821d997c58fe327a09bf38bf8a14e4cf1",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_960_S1T2/matches.pkl.gz",
+      "bytes": 25002532,
+      "sha256": "40c0d332ee1486d43bfec47e5e26a7c5358f34af346f441d0f900987b9525e60",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_960_S1T2/predictions.jsonl.gz",
+      "bytes": 22223868,
+      "sha256": "a64e5f0f34e3af74e8ad6531e1894713279bbba73a632219244ee19df5c7d1a5",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_960_S1T3/matches.pkl.gz",
+      "bytes": 13968625,
+      "sha256": "5688f713239ac5a34b03a43cd0bf904de8b05c599ae4cc5660e28e38a94515c0",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_960_S1T3/predictions.jsonl.gz",
+      "bytes": 11929136,
+      "sha256": "b34023e6b5ba620359754137af73dce827cbe1a4c0692a0ff117a40441f68027",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_960_S2T1/matches.pkl.gz",
+      "bytes": 33433378,
+      "sha256": "dfa97c0be43949d77c7c909659ca6efd1e58dc3ba6e497bfd77c325d7434d53f",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_960_S2T1/predictions.jsonl.gz",
+      "bytes": 31976889,
+      "sha256": "12b89192224c2093148f0e6ba9a54626fa79c21ce938e9e448d61fe9e92ec419",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_960_S2T2/matches.pkl.gz",
+      "bytes": 28593866,
+      "sha256": "bf014282204961c87533cc518620bcec92da528ceda441053f9ac91344961d72",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_960_S2T2/predictions.jsonl.gz",
+      "bytes": 26704078,
+      "sha256": "2704dfddb952699a0aaa93dada8b226595632fed0f5d384c01fbd6c87c8eefe1",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_960_S2T3/matches.pkl.gz",
+      "bytes": 19258020,
+      "sha256": "7824def2aa1a9b1d571a9970c748662975dd76ed99da4b44f9a4ec854ae26b61",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_960_S2T3/predictions.jsonl.gz",
+      "bytes": 18516663,
+      "sha256": "87e465f320abcec16b9a603c3bd1f53b462374a5854119210006f2bf6cc43a6c",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_960_S3T1/matches.pkl.gz",
+      "bytes": 27382719,
+      "sha256": "b26d0a306cfdead946929843057417514db990e00ac9099f1659bfd81103eee6",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_960_S3T1/predictions.jsonl.gz",
+      "bytes": 25134801,
+      "sha256": "7d5ef7f907a2da0582bdff69cbba49e61634f8d94e1018f18f5f2d1dd04ad5e0",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_960_S3T2/matches.pkl.gz",
+      "bytes": 21977125,
+      "sha256": "a95716dd3314ebd5cf70e9159ede247e0598eacc048e7e243bd3949139c695bc",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_960_S3T2/predictions.jsonl.gz",
+      "bytes": 18871836,
+      "sha256": "a99dc359caaa872bc5a486e58ef87bcfc7c827d41bff95026569654b16ea111d",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_960_S3T3/matches.pkl.gz",
+      "bytes": 10401320,
+      "sha256": "3234ee6b6cda44f4588fe2f1a02f50123bf64d2ee215db3cbf2466a03b41816b",
+      "role": "trusted_local_match_cache",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "20261127T135759441735Z/yolov8s_finetuned_960_S3T3/predictions.jsonl.gz",
+      "bytes": 8350931,
+      "sha256": "db7d8c6e1b7c0d83a64d627b41d2e01edf1b57e4bb15600a7f08649529cfc90c",
+      "role": "raw_predictions",
+      "public": false,
+      "recompute": "registered checkpoint + frozen materialized inputs + executed source"
+    },
+    {
+      "logical_path": "formal_pilot/20261127T135651092171Z/leaf_yolo_n_external_640_CLEAN/predictions.jsonl.gz",
+      "bytes": 2046051,
+      "sha256": "48fb365e495334a77e18643c2050ff7cccf77c266218940f87d50b8afd3fc7bc",
+      "role": "pilot_raw_evidence",
+      "public": false,
+      "recompute": "formal pilot command"
+    },
+    {
+      "logical_path": "formal_pilot/20261127T135651092171Z/leaf_yolo_n_external_640_CLEAN/matches.pkl.gz",
+      "bytes": 1742863,
+      "sha256": "c8b3541b4186c53ebdc54f79dbe86fac2bdfe4f920daee2a480e09ff04e8105d",
+      "role": "pilot_raw_evidence",
+      "public": false,
+      "recompute": "formal pilot command"
+    },
+    {
+      "logical_path": "formal_pilot/20261127T135651092171Z/yolo11n_finetuned_640_CLEAN/predictions.jsonl.gz",
+      "bytes": 1345835,
+      "sha256": "46473d5a57ba63934c3e2d786f8925ffbe9cd838f1d1fcdc1cdae2508b106d6a",
+      "role": "pilot_raw_evidence",
+      "public": false,
+      "recompute": "formal pilot command"
+    },
+    {
+      "logical_path": "formal_pilot/20261127T135651092171Z/yolo11n_finetuned_640_CLEAN/matches.pkl.gz",
+      "bytes": 1349934,
+      "sha256": "68d77a5bb1d9279d654a766ec259590554e0ff898816c038a8d94e844e2fba34",
+      "role": "pilot_raw_evidence",
+      "public": false,
+      "recompute": "formal pilot command"
+    },
+    {
+      "logical_path": "formal_pilot/20261127T135651092171Z/yolo11s_finetuned_1280_CLEAN/predictions.jsonl.gz",
+      "bytes": 1243955,
+      "sha256": "90e33ca70c66ce888c7a2b6bb78071b22132a2b49d67edc422ffcdbb6eb1ad6a",
+      "role": "pilot_raw_evidence",
+      "public": false,
+      "recompute": "formal pilot command"
+    },
+    {
+      "logical_path": "formal_pilot/20261127T135651092171Z/yolo11s_finetuned_1280_CLEAN/matches.pkl.gz",
+      "bytes": 1169941,
+      "sha256": "92d05ce099cde3cf17540727cd811ca5db0e93d12fcbad1feaaa388df66cdfb4",
+      "role": "pilot_raw_evidence",
+      "public": false,
+      "recompute": "formal pilot command"
+    },
+    {
+      "logical_path": "formal_pilot/20261127T135651092171Z/yolo11s_finetuned_640_CLEAN/predictions.jsonl.gz",
+      "bytes": 1003480,
+      "sha256": "a9e3c7a09808d69fd9ba1c93053612aca0ca9ff39171152a4356871f759e85c3",
+      "role": "pilot_raw_evidence",
+      "public": false,
+      "recompute": "formal pilot command"
+    },
+    {
+      "logical_path": "formal_pilot/20261127T135651092171Z/yolo11s_finetuned_640_CLEAN/matches.pkl.gz",
+      "bytes": 1061702,
+      "sha256": "b3804c2181a0d321a4a0db951b8e32160b3a2c6bc3197e43aa623129ccc56b93",
+      "role": "pilot_raw_evidence",
+      "public": false,
+      "recompute": "formal pilot command"
+    },
+    {
+      "logical_path": "formal_pilot/20261127T135651092171Z/yolo11s_finetuned_960_CLEAN/predictions.jsonl.gz",
+      "bytes": 1186038,
+      "sha256": "9fc109f4ee481f36f27f57baa065e87c0813b6eb9ec42fa78e85de192b25db21",
+      "role": "pilot_raw_evidence",
+      "public": false,
+      "recompute": "formal pilot command"
+    },
+    {
+      "logical_path": "formal_pilot/20261127T135651092171Z/yolo11s_finetuned_960_CLEAN/matches.pkl.gz",
+      "bytes": 1169600,
+      "sha256": "c84dba78ca1941e758878450ce889068a24de1e3cec2ce75e27ce44f39f38f38",
+      "role": "pilot_raw_evidence",
+      "public": false,
+      "recompute": "formal pilot command"
+    },
+    {
+      "logical_path": "formal_pilot/20261127T135651092171Z/yolo26n_finetuned_640_CLEAN/predictions.jsonl.gz",
+      "bytes": 1277669,
+      "sha256": "5db79afe21e5ed1902455ef5215eaaa430f6eebdbd6d8a9bda93a3d574b1d6c4",
+      "role": "pilot_raw_evidence",
+      "public": false,
+      "recompute": "formal pilot command"
+    },
+    {
+      "logical_path": "formal_pilot/20261127T135651092171Z/yolo26n_finetuned_640_CLEAN/matches.pkl.gz",
+      "bytes": 1283884,
+      "sha256": "1ddd9f5cbb299ce8c8acbfe3039621c9c1890100f97d22df960f555a2c8306c4",
+      "role": "pilot_raw_evidence",
+      "public": false,
+      "recompute": "formal pilot command"
+    },
+    {
+      "logical_path": "formal_pilot/20261127T135651092171Z/yolo26s_finetuned_1280_CLEAN/predictions.jsonl.gz",
+      "bytes": 1120895,
+      "sha256": "11ca71cd1483b52f0470f35a1d9ca55200c55c7310773eb33b4c957e822cdf22",
+      "role": "pilot_raw_evidence",
+      "public": false,
+      "recompute": "formal pilot command"
+    },
+    {
+      "logical_path": "formal_pilot/20261127T135651092171Z/yolo26s_finetuned_1280_CLEAN/matches.pkl.gz",
+      "bytes": 1084590,
+      "sha256": "daeb7b03f42bee6ac45d52edfb25878ffab2b90f8c499788a64c509fb0afb055",
+      "role": "pilot_raw_evidence",
+      "public": false,
+      "recompute": "formal pilot command"
+    },
+    {
+      "logical_path": "formal_pilot/20261127T135651092171Z/yolo26s_finetuned_640_CLEAN/predictions.jsonl.gz",
+      "bytes": 923399,
+      "sha256": "aae928e9f2be113a111e5efded8fc65b889b77e4059f2a2052a4cabd586f32ef",
+      "role": "pilot_raw_evidence",
+      "public": false,
+      "recompute": "formal pilot command"
+    },
+    {
+      "logical_path": "formal_pilot/20261127T135651092171Z/yolo26s_finetuned_640_CLEAN/matches.pkl.gz",
+      "bytes": 1004832,
+      "sha256": "b532c0b98109f8707300f6e6cc55d8249f0e9f35aefff3060f2e60bf141d911b",
+      "role": "pilot_raw_evidence",
+      "public": false,
+      "recompute": "formal pilot command"
+    },
+    {
+      "logical_path": "formal_pilot/20261127T135651092171Z/yolo26s_finetuned_960_CLEAN/predictions.jsonl.gz",
+      "bytes": 1073967,
+      "sha256": "d65ab4812389821cb60a55d1e41121de157a2fb0179024e16dc0c51d3d2cb103",
+      "role": "pilot_raw_evidence",
+      "public": false,
+      "recompute": "formal pilot command"
+    },
+    {
+      "logical_path": "formal_pilot/20261127T135651092171Z/yolo26s_finetuned_960_CLEAN/matches.pkl.gz",
+      "bytes": 1074767,
+      "sha256": "e4bf731475e832eb06f7abfe4ecd7d2245cd575a14e3b723fee3d4ca55a16eb5",
+      "role": "pilot_raw_evidence",
+      "public": false,
+      "recompute": "formal pilot command"
+    },
+    {
+      "logical_path": "formal_pilot/20261127T135651092171Z/yolov8n_finetuned_640_CLEAN/predictions.jsonl.gz",
+      "bytes": 1330472,
+      "sha256": "342dbcaa8274af5c07785fff54b434470dcc5508aa0c1a39a11c622beae3db37",
+      "role": "pilot_raw_evidence",
+      "public": false,
+      "recompute": "formal pilot command"
+    },
+    {
+      "logical_path": "formal_pilot/20261127T135651092171Z/yolov8n_finetuned_640_CLEAN/matches.pkl.gz",
+      "bytes": 1324777,
+      "sha256": "bacb2c86f7e48103c4b526145370af11aebc0764e59888f9bd9257aa0f60648e",
+      "role": "pilot_raw_evidence",
+      "public": false,
+      "recompute": "formal pilot command"
+    },
+    {
+      "logical_path": "formal_pilot/20261127T135651092171Z/yolov8s_finetuned_1280_CLEAN/predictions.jsonl.gz",
+      "bytes": 1194355,
+      "sha256": "4961b71016350dbca4a95919abafb1d6902c8e461acb74160124798dd410d817",
+      "role": "pilot_raw_evidence",
+      "public": false,
+      "recompute": "formal pilot command"
+    },
+    {
+      "logical_path": "formal_pilot/20261127T135651092171Z/yolov8s_finetuned_1280_CLEAN/matches.pkl.gz",
+      "bytes": 1150230,
+      "sha256": "7368e5a7651e43813598300c2bf204d88f031dcc07cc4a95d4ab53b6d81470ed",
+      "role": "pilot_raw_evidence",
+      "public": false,
+      "recompute": "formal pilot command"
+    },
+    {
+      "logical_path": "formal_pilot/20261127T135651092171Z/yolov8s_finetuned_640_CLEAN/predictions.jsonl.gz",
+      "bytes": 942600,
+      "sha256": "66850f0a0fcdc4a21539a3fde2406fdc4eee0f3c5727126668c29a40a95c5fb1",
+      "role": "pilot_raw_evidence",
+      "public": false,
+      "recompute": "formal pilot command"
+    },
+    {
+      "logical_path": "formal_pilot/20261127T135651092171Z/yolov8s_finetuned_640_CLEAN/matches.pkl.gz",
+      "bytes": 1014797,
+      "sha256": "b7f76e48948dffcaa24944732d1597dd215ed2201cc47e06be573cafff301cef",
+      "role": "pilot_raw_evidence",
+      "public": false,
+      "recompute": "formal pilot command"
+    },
+    {
+      "logical_path": "formal_pilot/20261127T135651092171Z/yolov8s_finetuned_960_CLEAN/predictions.jsonl.gz",
+      "bytes": 1142264,
+      "sha256": "4ff397e04ea47b2d4c2a4fe1e552878a7d5fcac8a323cc8ac010a3f97b8ed1ab",
+      "role": "pilot_raw_evidence",
+      "public": false,
+      "recompute": "formal pilot command"
+    },
+    {
+      "logical_path": "formal_pilot/20261127T135651092171Z/yolov8s_finetuned_960_CLEAN/matches.pkl.gz",
+      "bytes": 1144403,
+      "sha256": "f6b902c975b21f2a40b2c88084202fcd65fda6c92270add158e6238f7d4cb6e8",
+      "role": "pilot_raw_evidence",
+      "public": false,
+      "recompute": "formal pilot command"
+    },
+    {
+      "logical_path": "reference_pilot/20261127T134751890247Z/leaf_yolo_n_external_640_CLEAN/predictions.jsonl.gz",
+      "bytes": 1704768,
+      "sha256": "de7ce87feebeece054f11733b3f4c89fa7acd61966115f3a201d7f30a57222ba",
+      "role": "reference_pilot_raw_predictions",
+      "public": false,
+      "recompute": "original pycocotools formal pilot snapshot"
+    },
+    {
+      "logical_path": "reference_pilot/20261127T134751890247Z/yolo11n_finetuned_640_CLEAN/predictions.jsonl.gz",
+      "bytes": 1069111,
+      "sha256": "70983f226495998bc9242f13e059996ed778de910211d50774ef42ba5cabd919",
+      "role": "reference_pilot_raw_predictions",
+      "public": false,
+      "recompute": "original pycocotools formal pilot snapshot"
+    },
+    {
+      "logical_path": "reference_pilot/20261127T134751890247Z/yolo11s_finetuned_1280_CLEAN/predictions.jsonl.gz",
+      "bytes": 1009109,
+      "sha256": "c9613c749ffd187836c69d97c3106facebca82382b82c215044a953314dcc894",
+      "role": "reference_pilot_raw_predictions",
+      "public": false,
+      "recompute": "original pycocotools formal pilot snapshot"
+    },
+    {
+      "logical_path": "reference_pilot/20261127T134751890247Z/yolo11s_finetuned_640_CLEAN/predictions.jsonl.gz",
+      "bytes": 796305,
+      "sha256": "ced3031662e89d39e317360fe62e4f978ca8ecad4f562d60e15d0782ba8c1e72",
+      "role": "reference_pilot_raw_predictions",
+      "public": false,
+      "recompute": "original pycocotools formal pilot snapshot"
+    },
+    {
+      "logical_path": "reference_pilot/20261127T134751890247Z/yolo11s_finetuned_960_CLEAN/predictions.jsonl.gz",
+      "bytes": 954487,
+      "sha256": "3d477449b8a1091854c3eb38a7e5861c3dac9444ac1b34705e98b198b7c089bc",
+      "role": "reference_pilot_raw_predictions",
+      "public": false,
+      "recompute": "original pycocotools formal pilot snapshot"
+    },
+    {
+      "logical_path": "reference_pilot/20261127T134751890247Z/yolo26n_finetuned_640_CLEAN/predictions.jsonl.gz",
+      "bytes": 1017008,
+      "sha256": "4ca7739e0d003d17c5e185e9af2214673fbaae2f4c394c2631469446b318acbc",
+      "role": "reference_pilot_raw_predictions",
+      "public": false,
+      "recompute": "original pycocotools formal pilot snapshot"
+    },
+    {
+      "logical_path": "reference_pilot/20261127T134751890247Z/yolo26s_finetuned_1280_CLEAN/predictions.jsonl.gz",
+      "bytes": 912058,
+      "sha256": "0aee64e6ce8cfaa779a1dbf5a1a415c2481e19635c7f413a208243b18838de6d",
+      "role": "reference_pilot_raw_predictions",
+      "public": false,
+      "recompute": "original pycocotools formal pilot snapshot"
+    },
+    {
+      "logical_path": "reference_pilot/20261127T134751890247Z/yolo26s_finetuned_640_CLEAN/predictions.jsonl.gz",
+      "bytes": 734220,
+      "sha256": "da5369a8b3260b6b3f45a0c223ea85fd18115b7c6b8c7c39c3ad27ef730d1533",
+      "role": "reference_pilot_raw_predictions",
+      "public": false,
+      "recompute": "original pycocotools formal pilot snapshot"
+    },
+    {
+      "logical_path": "reference_pilot/20261127T134751890247Z/yolo26s_finetuned_960_CLEAN/predictions.jsonl.gz",
+      "bytes": 867917,
+      "sha256": "118bbaa98e683e06c140366d1c182b961fc9751fecef038f2d5d0a91f25d9fb2",
+      "role": "reference_pilot_raw_predictions",
+      "public": false,
+      "recompute": "original pycocotools formal pilot snapshot"
+    },
+    {
+      "logical_path": "reference_pilot/20261127T134751890247Z/yolov8n_finetuned_640_CLEAN/predictions.jsonl.gz",
+      "bytes": 1057465,
+      "sha256": "16f6490374f37fc5bae04918560ea974600b54aa346a65992befccbc751272a8",
+      "role": "reference_pilot_raw_predictions",
+      "public": false,
+      "recompute": "original pycocotools formal pilot snapshot"
+    },
+    {
+      "logical_path": "reference_pilot/20261127T134751890247Z/yolov8s_finetuned_1280_CLEAN/predictions.jsonl.gz",
+      "bytes": 968933,
+      "sha256": "20de9cfe82cfe06dde77b4d2f5f998793ba0e32aea44fc100acfe91071480383",
+      "role": "reference_pilot_raw_predictions",
+      "public": false,
+      "recompute": "original pycocotools formal pilot snapshot"
+    },
+    {
+      "logical_path": "reference_pilot/20261127T134751890247Z/yolov8s_finetuned_640_CLEAN/predictions.jsonl.gz",
+      "bytes": 751444,
+      "sha256": "d06b194a70930c25f524ed6071a327ea172be3bf99fd93ead1f7b703ba66e527",
+      "role": "reference_pilot_raw_predictions",
+      "public": false,
+      "recompute": "original pycocotools formal pilot snapshot"
+    },
+    {
+      "logical_path": "reference_pilot/20261127T134751890247Z/yolov8s_finetuned_960_CLEAN/predictions.jsonl.gz",
+      "bytes": 919060,
+      "sha256": "4f95b94fbd7185a783e9b19ebfd573519825c120cd5f3bc1da164e00dc41123d",
+      "role": "reference_pilot_raw_predictions",
+      "public": false,
+      "recompute": "original pycocotools formal pilot snapshot"
+    },
+    {
+      "logical_path": "cap_check/20261127T135220087379Z/leaf_yolo_n_external_640_predictions.jsonl.gz",
+      "bytes": 2403629,
+      "sha256": "0d675071c5e58a47dcdaad721e7662a04f794a1238d74b9cdec6b58a755500a3",
+      "role": "cap_sensitivity_predictions",
+      "public": false,
+      "recompute": "cap sensitivity command"
+    },
+    {
+      "logical_path": "cap_check/20261127T135220087379Z/yolo26s_finetuned_1280_predictions.jsonl.gz",
+      "bytes": 991157,
+      "sha256": "7fdaae8772735bea5a84a3391698e99267368a02aeb703dc0c78ab89c6adcca0",
+      "role": "cap_sensitivity_predictions",
+      "public": false,
+      "recompute": "cap sensitivity command"
+    },
+    {
+      "logical_path": "cap_check/20261127T135220087379Z/yolo26s_finetuned_640_predictions.jsonl.gz",
+      "bytes": 767091,
+      "sha256": "6aed3001a628a6bf8881ba4245351386c5ce723d8ff5aa946faa11b2e7f6d2bd",
+      "role": "cap_sensitivity_predictions",
+      "public": false,
+      "recompute": "cap sensitivity command"
+    },
+    {
+      "logical_path": "cap_check/20261127T135220087379Z/yolov8s_finetuned_1280_predictions.jsonl.gz",
+      "bytes": 1094079,
+      "sha256": "50b17a00c1090847817b80af22b7835bb24b4b012c87b79f7336b4ec4eb7b105",
+      "role": "cap_sensitivity_predictions",
+      "public": false,
+      "recompute": "cap sensitivity command"
+    },
+    {
+      "logical_path": "components/components/yolo26s_finetuned_1280_S1_blur_only/matches.pkl.gz",
+      "bytes": 23406505,
+      "sha256": "db5b8664488a49b1cf4907b8566dd0e9e7f589efc33a09a850cabd8db017248d",
+      "role": "supplemental_raw_evidence",
+      "public": false,
+      "recompute": "component/source-half control command"
+    },
+    {
+      "logical_path": "components/components/yolo26s_finetuned_1280_S1_blur_only/predictions.jsonl.gz",
+      "bytes": 23359804,
+      "sha256": "34965b16f8775961af54c7647d8e4d1e9e15fc217bf098637adf12e84794c81a",
+      "role": "supplemental_raw_evidence",
+      "public": false,
+      "recompute": "component/source-half control command"
+    },
+    {
+      "logical_path": "components/components/yolo26s_finetuned_1280_S1_noise_only/matches.pkl.gz",
+      "bytes": 28646066,
+      "sha256": "b32f235821eb95add576a53adb5516eb1adbd80a84b39307d9242cc4407a0140",
+      "role": "supplemental_raw_evidence",
+      "public": false,
+      "recompute": "component/source-half control command"
+    },
+    {
+      "logical_path": "components/components/yolo26s_finetuned_1280_S1_noise_only/predictions.jsonl.gz",
+      "bytes": 27484343,
+      "sha256": "c666bfe48c708b6c6b856f9b3bfc6208b76e466630dd097227cbb0b7344116ae",
+      "role": "supplemental_raw_evidence",
+      "public": false,
+      "recompute": "component/source-half control command"
+    },
+    {
+      "logical_path": "components/components/yolo26s_finetuned_1280_S3_blur_only/matches.pkl.gz",
+      "bytes": 16142222,
+      "sha256": "f81a604fa8a82c0814e338ac5881be8afad653d84ebb4b71a214886f6bb9a94c",
+      "role": "supplemental_raw_evidence",
+      "public": false,
+      "recompute": "component/source-half control command"
+    },
+    {
+      "logical_path": "components/components/yolo26s_finetuned_1280_S3_blur_only/predictions.jsonl.gz",
+      "bytes": 14916285,
+      "sha256": "30a8406e3beae2a184184b2951798ba26fa377bda68895a8924377d4a7fa8798",
+      "role": "supplemental_raw_evidence",
+      "public": false,
+      "recompute": "component/source-half control command"
+    },
+    {
+      "logical_path": "components/components/yolo26s_finetuned_1280_S3_noise_only/matches.pkl.gz",
+      "bytes": 24491479,
+      "sha256": "dd0e22ba5dc3523bfab13e2df03e7b1a241ff78a7ac8c4baedd9ef774b14646d",
+      "role": "supplemental_raw_evidence",
+      "public": false,
+      "recompute": "component/source-half control command"
+    },
+    {
+      "logical_path": "components/components/yolo26s_finetuned_1280_S3_noise_only/predictions.jsonl.gz",
+      "bytes": 22234124,
+      "sha256": "93117321e50175dda9eca260b7c1185874961861c80988a89331f75fb52c7d0a",
+      "role": "supplemental_raw_evidence",
+      "public": false,
+      "recompute": "component/source-half control command"
+    },
+    {
+      "logical_path": "components/components/yolo26s_finetuned_1280_SOURCE_HALF/matches.pkl.gz",
+      "bytes": 27632639,
+      "sha256": "af2822963be256a86ebb5a21dc460e69f7d0de2271b05b26fe2f6996dabd6e79",
+      "role": "supplemental_raw_evidence",
+      "public": false,
+      "recompute": "component/source-half control command"
+    },
+    {
+      "logical_path": "components/components/yolo26s_finetuned_1280_SOURCE_HALF/predictions.jsonl.gz",
+      "bytes": 27347582,
+      "sha256": "c870b518f2bfd35aa284c719b1db522cc62a50e5cedcfa6c7649ff41995f49cf",
+      "role": "supplemental_raw_evidence",
+      "public": false,
+      "recompute": "component/source-half control command"
+    },
+    {
+      "logical_path": "components/components/yolo26s_finetuned_640_S1_blur_only/matches.pkl.gz",
+      "bytes": 16719411,
+      "sha256": "c31aa91b5cd6d71e52638cde24adce1de9c7509615e88d9f268cb7647e428496",
+      "role": "supplemental_raw_evidence",
+      "public": false,
+      "recompute": "component/source-half control command"
+    },
+    {
+      "logical_path": "components/components/yolo26s_finetuned_640_S1_blur_only/predictions.jsonl.gz",
+      "bytes": 14499276,
+      "sha256": "765add73f6ae9fbac539ece55b0cb018806ea0cec781b5cfd1229dc620bd6364",
+      "role": "supplemental_raw_evidence",
+      "public": false,
+      "recompute": "component/source-half control command"
+    },
+    {
+      "logical_path": "components/components/yolo26s_finetuned_640_S1_noise_only/matches.pkl.gz",
+      "bytes": 26642617,
+      "sha256": "293bac56d885b6a51939b255cc7b5ec49f9a9e4437ffdd81e521a62559371778",
+      "role": "supplemental_raw_evidence",
+      "public": false,
+      "recompute": "component/source-half control command"
+    },
+    {
+      "logical_path": "components/components/yolo26s_finetuned_640_S1_noise_only/predictions.jsonl.gz",
+      "bytes": 23417126,
+      "sha256": "d0bd8b28449e76eb2dc7c9e1a1ca9ca9cfded7b3df0016e728afe2f00efa813a",
+      "role": "supplemental_raw_evidence",
+      "public": false,
+      "recompute": "component/source-half control command"
+    },
+    {
+      "logical_path": "components/components/yolo26s_finetuned_640_S3_blur_only/matches.pkl.gz",
+      "bytes": 13565691,
+      "sha256": "6ef73fa36672afa373898834c37a6b0958cbba2d2d4891647edef90d3edae7b8",
+      "role": "supplemental_raw_evidence",
+      "public": false,
+      "recompute": "component/source-half control command"
+    },
+    {
+      "logical_path": "components/components/yolo26s_finetuned_640_S3_blur_only/predictions.jsonl.gz",
+      "bytes": 11125681,
+      "sha256": "82a90c59f8e089d0820bbfe4c4f216030a05ccacbd97cab1032cb56aeb8fd040",
+      "role": "supplemental_raw_evidence",
+      "public": false,
+      "recompute": "component/source-half control command"
+    },
+    {
+      "logical_path": "components/components/yolo26s_finetuned_640_S3_noise_only/matches.pkl.gz",
+      "bytes": 23377688,
+      "sha256": "5b247c60baf9471f445d7432e1f6f9c48cf6d106bcb4d9202b0fd9d5019e6a07",
+      "role": "supplemental_raw_evidence",
+      "public": false,
+      "recompute": "component/source-half control command"
+    },
+    {
+      "logical_path": "components/components/yolo26s_finetuned_640_S3_noise_only/predictions.jsonl.gz",
+      "bytes": 19915490,
+      "sha256": "48679e126d9b039390edb1b81eb053faacf001599cb48f405159628399b1d83e",
+      "role": "supplemental_raw_evidence",
+      "public": false,
+      "recompute": "component/source-half control command"
+    },
+    {
+      "logical_path": "components/components/yolo26s_finetuned_640_SOURCE_HALF/matches.pkl.gz",
+      "bytes": 24184206,
+      "sha256": "9caf7c45d065c3f0f9794c17f4c7b3105defaea7d450c356fcfd0ab314c7c06f",
+      "role": "supplemental_raw_evidence",
+      "public": false,
+      "recompute": "component/source-half control command"
+    },
+    {
+      "logical_path": "components/components/yolo26s_finetuned_640_SOURCE_HALF/predictions.jsonl.gz",
+      "bytes": 21773393,
+      "sha256": "a5d47bab1df33d9d99b637429000d09a80bf5d3048ece5b72dcee3eb9d1b5824",
+      "role": "supplemental_raw_evidence",
+      "public": false,
+      "recompute": "component/source-half control command"
+    },
+    {
+      "logical_path": "failed_attempt/20261127T135759441735Z/yolo26n_finetuned_640_S3T1/predictions.jsonl.gz",
+      "bytes": 8661670,
+      "sha256": "de0ec3ff9ff28bdf76048f466b3fbfa9f4110f0b221b7bcb8350e464a1c65aad",
+      "role": "failed_attempt_partial_predictions",
+      "public": false,
+      "recompute": "failure evidence only; completed retry is separately indexed"
+    },
+    {
+      "logical_path": "aborted_core/20261127T135048693588Z/yolo26s_finetuned_640_CLEAN/predictions.jsonl.gz",
+      "bytes": 17210850,
+      "sha256": "255c977b56e227b2b6f8217fd699d6e26f576f4e07edd304c8aecfaf6e59caae",
+      "role": "incomplete_excluded_predictions",
+      "public": false,
+      "recompute": "not a completed experiment; preserve original interrupted artifact"
+    }
+  ],
+  "local_only": true
+}

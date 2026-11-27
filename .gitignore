@@ -2,6 +2,7 @@
 /*
 !/README.md
 !/.gitignore
+!/.gitattributes
 !/code/
 !/experiments/
 !/reports/
@@ -30,6 +31,10 @@ __pycache__/
 *.npy
 *.npz
 *.cache
+*.pkl
+*.pkl.gz
+*.pickle
+*.safetensors
 *.log
 *.jsonl
 predictions*.json

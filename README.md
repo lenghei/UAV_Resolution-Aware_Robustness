@@ -1,50 +1,47 @@
 # UAV-Res
 
-Resolution-aware robustness of small-object detection in degraded UAV imagery.
+Variability-guided resolution-aware robustness of UAV small-object detection.
 
-Paper: Variability-Guided Resolution-Aware Configuration Modeling for Robust UAV
-Small-Object Detection under Compound Degradations.
+Seven existing YOLOv8/YOLO11/YOLO26 and external LEAF-YOLO-N checkpoints define
+13 inference settings. The study covers 117 degraded cells, 13 original CLEAN
+controls, eight blur/noise component controls and two paired source-resolution
+controls on VisDrone2019-DET. Detector training is outside this workflow.
 
-Existing YOLOv8/YOLO11/YOLO26 checkpoints and external LEAF-YOLO-N are registered
-separately. A two-image clean engineering smoke has completed; the full matrix,
-performance predictor and configuration recommendations remain pending.
+UVL/FlamaPy validates and samples the admitted experiment space. Performance surrogates
+are fitted only to measured fit-group AP. Grouped holdouts, paired dataset-AP
+bootstrap, effective-pixel recall and offline budget scenarios support analysis.
 
-FlamaPy/UVL supports configuration modeling and experiment sampling.
-Any performance predictor would need to be fitted to measured results.
-
-Repository: shared code and [UVL models](code/feature_models/),
-[experiments](experiments/) and [compact results](reports/).
-Research drafts, methodological notes and Chinese reports stay outside Git in
-the local project's `datasets/reportcn/` directory.
-
-Local runtime: `../.venv/`. From this repository in PowerShell:
-
-```powershell
-& ../.venv/Scripts/python.exe -B code/check_feature_models.py
-& ../.venv/Scripts/python.exe -B -m unittest discover -s code/legacy -p 'new_test_*.py' -v
-& ../.venv/Scripts/python.exe -B code/pilot.py
-```
-
-The pilot defaults to dry run. Explicit `--run` is limited to two clean images,
-three internal checkpoints and 640/960/1280, FP32 batch1. It does not train.
-The rerun design is 117 degraded cells plus 13 original CLEAN controls.
-Training size and inference size remain distinct. Protocol admission is pending;
-historical values do not count as completed new experiments.
-Raw data, weights and full runs stay outside Git under the local project root.
-
-## Rebuild figures from GitHub data
+## Rebuild figures
 
 ```bash
 python -m pip install -r code/requirements_figures.txt
 python -B code/make_figures.py
 ```
 
-This creates six numeric figures in `reports/figures/` using committed data only.
-It needs no weights, VisDrone download, CUDA or local E-drive paths. The GitHub
-Actions **Make figures** workflow runs the same command and uploads a `figures`
-artifact. Use **Actions → Make figures → Run workflow** for a manual run.
+Committed numerical data is sufficient: no weights, dataset download or CUDA.
+Figures appear in `reports/figures/`. The **Make figures** push workflow also
+builds them. Manual dispatch requires that workflow on the default branch.
 
-[All compact result data](reports/) includes full imported historical tables,
-source evidence, the 130-cell rerun inventory, and all 18 smoke predictions/timings.
-Historical figures are explicitly labeled; paper results will be revised after
-the new experiments. Large local evidence is listed by logical path, size and SHA.
+## Reproduce experiments
+
+Use an isolated Python 3.11 environment (`../.venv/` locally), registered weight
+SHA256 values and the native dataset. See [the experiment entry](experiments/exp02_resolution_robustness/).
+The pipeline preserves complete predictions locally, verifies completed cells,
+and keeps failed attempts. A logged geometry amendment preserves/counts finite
+inverted raw boxes while retaining every image and GT for evaluation.
+
+## Data and interpretation
+
+[Reports](reports/) contain complete compact measurements, source/configuration
+hashes, bootstrap draws, grouped metrics and acquisition sequences. Large raw
+predictions, trusted matching caches, images and weights remain local and are
+indexed by size and SHA256. Historical imports are labeled separately.
+
+Metrics use a custom native10 COCO-style ignore-union protocol with dense cap3000
+and train-fitted relative size bins. External training/source differences,
+prior validation-set model selection, unverified filename-prefix scene groups
+and one sequential laptop hardware run limit generalization. Recommendations
+use an offline known-condition catalog; per-image adaptive routing is untested.
+
+Code and UVL models stay in `code/`; Chinese reports and paper drafts stay outside
+Git in the local project's `datasets/reportcn/` directory.

@@ -8,15 +8,103 @@
   "historically_reported_core_cells": 81,
   "smoke_prediction_rows": 18,
   "large_local_files": 680,
-  "historical_status": "Reported metrics preserved; raw prediction replay and protocol admission pending",
+  "historical_status": "Historical metrics retained separately; new native10 dense3000 rerun complete; no equivalence to historical protocol claimed",
   "public_files": {
+    "absolute_bootstrap.csv.gz": {
+      "bytes": 1318142,
+      "sha256": "e4b0bcff6cb470b2e343673c3b39d9f019ab7c2b25b1682e709766cac2eb6d1b"
+    },
+    "absolute_intervals.csv": {
+      "bytes": 6560,
+      "sha256": "3ff75528263034496bb0cf7a8cd4a31699ff5c5410ef8933e06b3f46c5880958"
+    },
+    "analysis_receipt.json": {
+      "bytes": 2028,
+      "sha256": "f31104171fe8683d88e58c3c0906d7cff3fa2baa2eb55e72d8c8273967c27da4"
+    },
+    "component_config.json": {
+      "bytes": 818,
+      "sha256": "6a33f2c7afbc77c60cff2ff69e0d526bdb92090a2f68b0ef69ae1a542d917e24"
+    },
+    "component_effects.csv": {
+      "bytes": 4092,
+      "sha256": "e7658364a45662b6b288763358ef5dcb1d306dfd3c6f8bd7f734370530a66565"
+    },
+    "component_input_manifest.json": {
+      "bytes": 483478,
+      "sha256": "ea04a9e95a7319d0683e943f4acbc36b31854acea144a2273cb8fee8478c46e4"
+    },
+    "component_measurements.csv.gz": {
+      "bytes": 149299,
+      "sha256": "1c5d541304d4c89818554aaaacea2c524212b8c461729931276f60bba2f7236d"
+    },
+    "component_source_metrics.json.gz": {
+      "bytes": 30570,
+      "sha256": "edbc8c95d20a398f30a7dcfb64f7d4a2384445a36dd0429384dccc6e63d341a9"
+    },
+    "component_summary.csv": {
+      "bytes": 2206,
+      "sha256": "827a3757a91aa993fbf4c4f748aecfaf398f2f544ea7c6fd67d2489c89786535"
+    },
+    "configuration_scenarios.csv": {
+      "bytes": 97006,
+      "sha256": "dea6d1eb2b64c83c7ddd33391670345caf5c3c26842bf9bf1b398057e82ea8f9"
+    },
+    "coordinate_validation_diagnostics.json": {
+      "bytes": 755,
+      "sha256": "56c228c3e40e8f736a7ecf19bd61129664e95b6d465f1272c76db2cf66a81766"
+    },
     "core_matrix.csv": {
-      "bytes": 11279,
-      "sha256": "ee64f532f930714598e015b3a3086a45294d0f2f73157d4aae33c62edaa62877"
+      "bytes": 49827,
+      "sha256": "061b12eefe6a9be0a043047af7fc3aabfbe453be6d47f7f4ab0674f24e862a55"
+    },
+    "detection_cap_sensitivity.json": {
+      "bytes": 3527,
+      "sha256": "5349a1d7e81a37f55fff44990bc7e03b3eb4f07a79f83db7de1d8a52e179f84b"
+    },
+    "evaluator_parity.json": {
+      "bytes": 465,
+      "sha256": "bec34d7229a9b52a1a50ecbc9ce99042bb61a23414847e5e67ee06cdf01a2aa2"
+    },
+    "failure_regions.csv": {
+      "bytes": 98059,
+      "sha256": "050abf9444ef1245ac72092cae494f7b9731efa91bf21de604f71d4ce64945f2"
     },
     "feature_model_validation.json": {
       "bytes": 57674,
       "sha256": "23c8eee006e283bd552b9ceb101679d240d8ffb31d55073c68e9165fa9d261df"
+    },
+    "filename_prefix_proxy_bootstrap_indices.jsonl.gz": {
+      "bytes": 435255,
+      "sha256": "47a18f447722df3d52e212eeaa022cb8fc3d5f5943d1abece060b9ca2fd6b000"
+    },
+    "flamapy_clean_reproduction.json": {
+      "bytes": 408,
+      "sha256": "ffb0cb5d39f3a547afc9f16508fc93c6149f29c5b82288e124304c4dee88c93e"
+    },
+    "formal_pilot.json": {
+      "bytes": 29632,
+      "sha256": "de3857ba6a2b6b7f76eaee2fc8f8f3b9411bdc8fb5bd3c254427a2038045ac0b"
+    },
+    "formal_pilot_measurements.csv.gz": {
+      "bytes": 19599,
+      "sha256": "9db60ce7403d9e6eea3e09084a285b196a9abd3ebfdf175b4374d5e39d1d5d17"
+    },
+    "formal_pilot_source_metrics.json.gz": {
+      "bytes": 30671,
+      "sha256": "74d0ffc6f981b214a7fb717b469e34ba13a7079e75f698ef6b240cbe6dbaf92e"
+    },
+    "group_roles.json": {
+      "bytes": 358,
+      "sha256": "97bb1950d9ea53fc592956b47a4ecfb5a9dba39b87c1273fd67277ae75c28585"
+    },
+    "grouped_metrics.csv.gz": {
+      "bytes": 39988,
+      "sha256": "a08e6bfad060c50b603f169e0534e74743c2831665e4d658cb49fc90e72db041"
+    },
+    "image_bootstrap_indices.jsonl.gz": {
+      "bytes": 1890473,
+      "sha256": "0e4ae03097cc8c2da712adbdeb136a72c7ab074063c75883ee9e71504f090e0a"
     },
     "large_artifacts.json": {
       "bytes": 162396,
@@ -34,9 +122,113 @@
       "bytes": 1052682,
       "sha256": "100a7f21a9041702c4b8d1f5f7fdf5a97986f99c7f63648364ab669174ed2d3f"
     },
+    "measured_attempt_log.json": {
+      "bytes": 1425,
+      "sha256": "7f200141a8971311026b153d92663a361b4fa88b28ebe2504fb4966921f79164"
+    },
+    "measured_executed_sources.json.gz": {
+      "bytes": 32073,
+      "sha256": "e64873c53632343131bd836750b218c768d656947f5a555e067e3501e17405ad"
+    },
+    "measured_export_manifest.json": {
+      "bytes": 7716,
+      "sha256": "8eb4bea73c74498d11187fa5894a0ee69ef76860a1521faba91ac91299f6748c"
+    },
+    "measured_frozen_data.json.gz": {
+      "bytes": 862647,
+      "sha256": "1e66c37bba31521e1a0f9e0ab4ecb717d93972529cbca7beca4bc0956580ad8e"
+    },
+    "measured_hardware.json": {
+      "bytes": 480,
+      "sha256": "27c2a099d8007b84f81822777688a1206a90e1ab4cf09e740c0b38aba941a230"
+    },
+    "measured_large_artifacts.json": {
+      "bytes": 120437,
+      "sha256": "a1315f3156c4b015289e4492c0a277f5db2c446a51a249eb07eaf3cd2ed476d6"
+    },
+    "measured_measurements.csv.gz": {
+      "bytes": 4509667,
+      "sha256": "492084cebf578c11006dbe2af22ef0ecd972575178a8bc0f98c5c4e26a1e66b4"
+    },
+    "measured_metrics.csv.gz": {
+      "bytes": 377651,
+      "sha256": "556a4b12c5083751ff1a536c10aba09be35cb8f30414b4ad8c99b45380ba7cdc"
+    },
+    "measured_run.json": {
+      "bytes": 26218,
+      "sha256": "d3404faf114c4d9ffe71212f6270fad4c16b67a1ae1128f2dc007e25a8aa4a6d"
+    },
+    "measured_source_amendments.json.gz": {
+      "bytes": 37326,
+      "sha256": "20816680a48c914c9c538d4e1872e51dc523f9ecc72e25421709c9abcfbffc0a"
+    },
+    "measured_source_metrics.json.gz": {
+      "bytes": 377566,
+      "sha256": "e629d6aff549027f15fce1390ce4a73cd75f02b97c8e6b4316b57960f4f46208"
+    },
+    "measured_summary.csv": {
+      "bytes": 67779,
+      "sha256": "48b249e0db1f9d7e728de8bb8b5466255a58d66272fcacb764d4692cd16f6fed"
+    },
+    "measured_telemetry.json.gz": {
+      "bytes": 9392,
+      "sha256": "66074f8d7febd7ba3a904e0db4a084f36f025eaa21faf17fae40ff36a068fd25"
+    },
+    "observed_pareto.csv": {
+      "bytes": 13123,
+      "sha256": "efddc84d73cd350df1625a85de7ffb6e224cea0f18055a46c81bbb45f6d9b46b"
+    },
+    "paired_bootstrap.csv.gz": {
+      "bytes": 402517,
+      "sha256": "690d02164b818eda6c220bf7bb6b5508a87ffe078e4993bd8b68ea0f55ed4c7f"
+    },
+    "paired_effects.csv": {
+      "bytes": 3604,
+      "sha256": "1086e0ccc2cecdfcd942b73731a6b08c995a9d3f9b8783c3e512e2b654a5637f"
+    },
+    "pixel_bin_definition.json": {
+      "bytes": 503453,
+      "sha256": "0b8cb2dfd13186c7fd9b08c5be29a5e92137d0f4b429acf3792243cd5e5d68b5"
+    },
+    "pixel_image_counts.csv.gz": {
+      "bytes": 2282089,
+      "sha256": "b987e59c468febcb07192b9cc209ff8da5c3d2d8be75ac14c1564721335151e4"
+    },
+    "pixel_recall.csv": {
+      "bytes": 187922,
+      "sha256": "771318a902723f53520bd55fdc4ed6a0003843b6cca6c5c31c707c95036dc365"
+    },
+    "pixel_scale_receipt.json": {
+      "bytes": 14317,
+      "sha256": "537d795577c3fc0582052bb50029d9528f4bef55f2dfd2051ee43fe0ac545326"
+    },
+    "query_sequences.csv.gz": {
+      "bytes": 44815,
+      "sha256": "f351c952d1b69dcb41cf611411d56ff1fd06ad44a559e45ac08bdd20c09a85b8"
+    },
     "README.md": {
-      "bytes": 1978,
-      "sha256": "8021b1325bb5a4999ff8ca84df83c38903af439cc1f4b49968dd463e7bcb0e09"
+      "bytes": 2213,
+      "sha256": "153575d4e14cc0abc56a730cc3aa577b2289477ba8315ce15244305b33997b46"
+    },
+    "reference_formal_pilot.json": {
+      "bytes": 28295,
+      "sha256": "bafa0e236cdb636ebf3f098f12384bd58827b539d7e196f72b7020bfe979d048"
+    },
+    "reference_pilot_measurements.csv.gz": {
+      "bytes": 19596,
+      "sha256": "1adbc2742b44412f1b67a6e037f91dcdb03ea85a32609516cfe63aba192bb2e1"
+    },
+    "reference_pilot_source_metrics.json.gz": {
+      "bytes": 30695,
+      "sha256": "966e4afa56d0615872b7351705a4d970d1f5ac839d58c8a0fca0d6990cf28a36"
+    },
+    "sampling_design.json": {
+      "bytes": 18437,
+      "sha256": "91545719d9d7fdcc5a9e702b77a60a9ac527c43e031b7a5c921870285a00f7d8"
+    },
+    "sampling_trials.csv": {
+      "bytes": 139327,
+      "sha256": "41cdc9dc822cf0111c00be341e6614556332910bbadce2e3c12b001f3e0b979f"
     },
     "smoke_measurements.csv": {
       "bytes": 2665,
@@ -61,9 +253,24 @@
     "smoke_timing.png": {
       "bytes": 81769,
       "sha256": "1d3257d571ccd9cdbe4b98ad15c86fb1ccf51d0870ffb3e23620b86f08ac1102"
+    },
+    "surrogate_holdout.csv": {
+      "bytes": 5522,
+      "sha256": "60c120666b7029cebcee8ea31fab775ddcee76c61d8260a473dab497885500a2"
+    },
+    "workflow_completion.json": {
+      "bytes": 3309,
+      "sha256": "08e21c4923126688f682ca38357eae77ae9afc92fc5ca73224a690768d7e0512"
+    },
+    "workflow_executed_sources.json.gz": {
+      "bytes": 36849,
+      "sha256": "6ebcfb989ca9c7efec40c6659a6af756b922ef755e8eadd8533b2ebe49421c4c"
     }
   },
-  "new_core_completed": 0,
+  "new_core_completed": 117,
   "source_metric_values_checked_against_json": 6240,
-  "source_metric_value_mismatches": 0
+  "source_metric_value_mismatches": 0,
+  "new_clean_completed": 13,
+  "new_supplemental_completed": 10,
+  "new_valid_image_forwards": 76720
 }

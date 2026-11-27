@@ -1,24 +1,28 @@
-# Data and figures
+# Result data
 
-| File | Content and status |
-| --- | --- |
-| `core_matrix.csv` | 117 degraded cells + 13 CLEAN controls. All are planned reruns; historical availability is a separate field. |
-| `legacy_metrics.csv.gz` | All 18,895 supplied provenance rows, with private paths removed. Reported historical data, not new measurements. |
-| `legacy_source_results.json.gz` | Complete found compact JSON/CSV source artifacts, not just selected paper numbers. |
-| `legacy_artifacts.json` | 540 referenced source artifacts; 539 found and hashed. The missing item is a historical published-results table. |
-| `large_artifacts.json` | 680 local prediction/cache files with logical locations, sizes and SHA256. Source media, weights and large caches stay local. |
-| `smoke_predictions.jsonl.gz` | All 18 engineering-smoke prediction records. |
-| `smoke_measurements.csv` / `smoke_run.json` | Per-image timing/memory, configuration, inputs and checkpoint hashes for the smoke. |
-| `feature_model_validation.json` | Actual UVL/SAT/count/signed-pair coverage results, configurations and samples. |
-| `result_catalog.json` | File identities and completeness counters. 6,240 historical size AP/AR values agree with their source JSON; this is not raw-prediction replay. |
-| `figures/` | Six generated numeric figures and their input/code hash manifest. |
+`measured_run.json` identifies the current core measurements and source amendments.
+The rerun design is 117 degraded cells + 13 original CLEAN controls. Ten separate
+component/source-resolution controls are in `component_*` files.
 
-Run `python -B code/make_figures.py` from the repository root. Standard Python,
-NumPy and Matplotlib suffice. Historical images/qualitative panels in the old
-manuscript are local assets; they are not claimed to be generated without data.
+- `measured_summary.csv`, `measured_metrics.csv.gz`, and `measured_source_metrics.json.gz`: complete core metrics.
+- `measured_measurements.csv.gz`: all per-image timing, memory, geometry and output counts.
+- `measured_frozen_data.json.gz`: memberships, roles, exact size-bin endpoints, seeds and pixel hashes.
+- `paired_*`, `absolute_*`, bootstrap indices and `failure_regions.csv`: paired uncertainty and finite-grid sensitivity scenarios.
+- `grouped_metrics.csv.gz`, `sampling_*`, `query_sequences.csv.gz`, and `surrogate_holdout.csv`: measured labels and retrospective sampling comparisons.
+- `configuration_scenarios.csv`: fit-only offline selection, evaluated on held-out image groups.
+- `component_*` and `pixel_*`: explanatory controls and data-fitted effective-pixel recall.
+- `measured_large_artifacts.json`: local raw prediction/cache references, sizes and SHA256.
+- `measured_executed_sources.json.gz` and `measured_source_amendments.json.gz`: exact executed source bytes, including the audited geometry amendment.
+- `workflow_completion.json` and `workflow_executed_sources.json.gz`: analysis commands, source hashes and exact source bytes before Git line-ending normalization.
 
-Future measured runs must publish all compact configuration, metric, per-image
-timing/memory and uncertainty tables, prediction references and failure status.
-Unmeasured cells stay empty. Publish small scored predictions compressed; index
-larger evidence with hashes and storage instructions instead of dropping it.
-Never combine internal native10, pretrained common6 and external LEAF tracks.
+AP/AR/recall values use fractions in [0,1]. Effects use AP fractions; figures
+multiply by 100 for percentage points. Historical imports explicitly named
+`legacy_*` retain their original units and are never counted as new measurements.
+Engineering smoke, both formal pilots, cap sensitivity, and failed attempts are
+preserved separately. Finite inverted raw predictions are retained and counted;
+positive-area conversion controls matching without dropping images or GT.
+
+Run `python code/make_figures.py` from the repository root to rebuild figures.
+Only public numerical data, NumPy and Matplotlib are required. Catalog hashes
+preserve exact evidence bytes across Windows and Linux. Original images, weights,
+full predictions and trusted matching caches remain outside Git.

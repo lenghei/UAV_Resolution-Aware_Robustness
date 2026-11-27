@@ -1,0 +1,710 @@
+{
+  "status": "complete",
+  "cells": [
+    {
+      "status": "measured",
+      "model": "leaf_yolo_n_external",
+      "inference_size": 640,
+      "condition": "CLEAN",
+      "images": 24,
+      "config_sha256": "6732107dc13d14a9e8c13c548572899374e4c7c02717ba9351689850e9e10e0c",
+      "checkpoint_sha256": "1b1e088578f45ae981d8f3f03900b964b97711ac67ff8088565647cd7fac89e5",
+      "artifacts": {
+        "matches.pkl.gz": "c8b3541b4186c53ebdc54f79dbe86fac2bdfe4f920daee2a480e09ff04e8105d",
+        "measurements.csv": "14e14740c0ec38dd3659172da55e1fcde74ec6b3a221db481597d339043d6567",
+        "metrics.json": "c282029d1f1167183f4958253c2661648265fc5788d2ac855acf138a3d8e1e85",
+        "predictions.jsonl.gz": "48fb365e495334a77e18643c2050ff7cccf77c266218940f87d50b8afd3fc7bc",
+        "telemetry.json": "57cb79e729054a264cd8770d17fb0ab678579c9c3f49bcaa94b56f96dddc9f6e"
+      },
+      "wall_seconds": 2.3353206000756472,
+      "ap50_95": 0.20707090571453104,
+      "ap50": 0.3788571675244574,
+      "latency_median_ms": 29.14159989450127,
+      "latency_p95_ms": 45.37618999602271,
+      "peak_allocated_bytes": 147037184,
+      "peak_reserved_bytes": 209715200,
+      "cap_hit_images": 9,
+      "training_started": false
+    },
+    {
+      "status": "measured",
+      "model": "yolo11n_finetuned",
+      "inference_size": 640,
+      "condition": "CLEAN",
+      "images": 24,
+      "config_sha256": "6732107dc13d14a9e8c13c548572899374e4c7c02717ba9351689850e9e10e0c",
+      "checkpoint_sha256": "f7312aa77c948815e719bdf53899b923d594afc5344462198791683a60fb7687",
+      "artifacts": {
+        "matches.pkl.gz": "68d77a5bb1d9279d654a766ec259590554e0ff898816c038a8d94e844e2fba34",
+        "measurements.csv": "96faab4fda40a8bdac4ffecb9583d4ee643b4167b0294d1ea2cc7408bea4b4d3",
+        "metrics.json": "4c8bfb78e4a472c24f293a8b58ba2221f19bf0f79372040600da75779dd902cf",
+        "predictions.jsonl.gz": "46473d5a57ba63934c3e2d786f8925ffbe9cd838f1d1fcdc1cdae2508b106d6a",
+        "telemetry.json": "d7e7cfb7497fb10a30e17a241aaa7937a04a6c6f8677801e47c75d679cd837f5"
+      },
+      "wall_seconds": 2.245696400059387,
+      "ap50_95": 0.15440492749404522,
+      "ap50": 0.28928406331901346,
+      "latency_median_ms": 19.103650003671646,
+      "latency_p95_ms": 29.502365051303045,
+      "peak_allocated_bytes": 69248512,
+      "peak_reserved_bytes": 92274688,
+      "cap_hit_images": 2,
+      "training_started": false
+    },
+    {
+      "status": "measured",
+      "model": "yolo11s_finetuned",
+      "inference_size": 1280,
+      "condition": "CLEAN",
+      "images": 24,
+      "config_sha256": "6732107dc13d14a9e8c13c548572899374e4c7c02717ba9351689850e9e10e0c",
+      "checkpoint_sha256": "839a3dcc962f2496777b87b7494b0584a74c940e03f75b7e6a7f699df798e0f1",
+      "artifacts": {
+        "matches.pkl.gz": "92d05ce099cde3cf17540727cd811ca5db0e93d12fcbad1feaaa388df66cdfb4",
+        "measurements.csv": "bf84b240fb36bb6caeb587c1ce570521c2c49641b3d412c632d3afe049dea29a",
+        "metrics.json": "547ee7d43eb02adaaca4c87295dfcc84154464d622e2a383664df139f5b90139",
+        "predictions.jsonl.gz": "90e33ca70c66ce888c7a2b6bb78071b22132a2b49d67edc422ffcdbb6eb1ad6a",
+        "telemetry.json": "d049e4be07a64dbf922711940de0e13565eda8d068110a9e40be68d0e2d3c5dd"
+      },
+      "wall_seconds": 2.1105392000172287,
+      "ap50_95": 0.30627418912650817,
+      "ap50": 0.5021163983647288,
+      "latency_median_ms": 30.329650035127997,
+      "latency_p95_ms": 31.9724700297229,
+      "peak_allocated_bytes": 249311232,
+      "peak_reserved_bytes": 329252864,
+      "cap_hit_images": 3,
+      "training_started": false
+    },
+    {
+      "status": "measured",
+      "model": "yolo11s_finetuned",
+      "inference_size": 640,
+      "condition": "CLEAN",
+      "images": 24,
+      "config_sha256": "6732107dc13d14a9e8c13c548572899374e4c7c02717ba9351689850e9e10e0c",
+      "checkpoint_sha256": "839a3dcc962f2496777b87b7494b0584a74c940e03f75b7e6a7f699df798e0f1",
+      "artifacts": {
+        "matches.pkl.gz": "b3804c2181a0d321a4a0db951b8e32160b3a2c6bc3197e43aa623129ccc56b93",
+        "measurements.csv": "6c09fde24e40730b82d95c17ce6a7b792e1b9f415c61c17e42a8ad6cd9be257f",
+        "metrics.json": "07fe64b321626c15e62c802a40d019fa1bb9348921ef8ef65b7e2728f5ec3679",
+        "predictions.jsonl.gz": "a9e3c7a09808d69fd9ba1c93053612aca0ca9ff39171152a4356871f759e85c3",
+        "telemetry.json": "b27f46fb7c80d57b05d07cc130f998ba410ee6101d5aa91b0a4c330ee0e4eb44"
+      },
+      "wall_seconds": 1.3369912998750806,
+      "ap50_95": 0.19681609745670056,
+      "ap50": 0.33274389459396003,
+      "latency_median_ms": 15.013499883934855,
+      "latency_p95_ms": 17.540490021929145,
+      "peak_allocated_bytes": 115667456,
+      "peak_reserved_bytes": 138412032,
+      "cap_hit_images": 1,
+      "training_started": false
+    },
+    {
+      "status": "measured",
+      "model": "yolo11s_finetuned",
+      "inference_size": 960,
+      "condition": "CLEAN",
+      "images": 24,
+      "config_sha256": "6732107dc13d14a9e8c13c548572899374e4c7c02717ba9351689850e9e10e0c",
+      "checkpoint_sha256": "839a3dcc962f2496777b87b7494b0584a74c940e03f75b7e6a7f699df798e0f1",
+      "artifacts": {
+        "matches.pkl.gz": "c84dba78ca1941e758878450ce889068a24de1e3cec2ce75e27ce44f39f38f38",
+        "measurements.csv": "c4c55cd19eacc7f8dba8c58a17899f07f3123b979c5b483a1b415071b36f00e0",
+        "metrics.json": "5f68d6954caca37abbaeb24b3930ee3512ae38ee8ccb9ee307d43d57784ba81d",
+        "predictions.jsonl.gz": "9fc109f4ee481f36f27f57baa065e87c0813b6eb9ec42fa78e85de192b25db21",
+        "telemetry.json": "6b44961e87aec73d418cc5ac092ecb0b5be47a7ab15148fdb0a3759f971f14c7"
+      },
+      "wall_seconds": 1.5622984999790788,
+      "ap50_95": 0.26271978564487003,
+      "ap50": 0.43465496712010526,
+      "latency_median_ms": 19.069549976848066,
+      "latency_p95_ms": 23.57324002077803,
+      "peak_allocated_bytes": 171447808,
+      "peak_reserved_bytes": 224395264,
+      "cap_hit_images": 2,
+      "training_started": false
+    },
+    {
+      "status": "measured",
+      "model": "yolo26n_finetuned",
+      "inference_size": 640,
+      "condition": "CLEAN",
+      "images": 24,
+      "config_sha256": "6732107dc13d14a9e8c13c548572899374e4c7c02717ba9351689850e9e10e0c",
+      "checkpoint_sha256": "957ad18b902cc697c4fa1900152917870d61e55494997188790a3321e0c92a87",
+      "artifacts": {
+        "matches.pkl.gz": "1ddd9f5cbb299ce8c8acbfe3039621c9c1890100f97d22df960f555a2c8306c4",
+        "measurements.csv": "b0304d0be132376bfe17fd83e0869ca8c65726ef08d4aebedfaf2e9ad7abf070",
+        "metrics.json": "e5ed19ad28e07426528f5a7a679a5af7445cb36e0f87ccf3d98edfb286095469",
+        "predictions.jsonl.gz": "5db79afe21e5ed1902455ef5215eaaa430f6eebdbd6d8a9bda93a3d574b1d6c4",
+        "telemetry.json": "d0ce10e50098ba27e9852827c9f2cb582c3b1614fd1185dc25c753b0c8be9f64"
+      },
+      "wall_seconds": 1.916286500170827,
+      "ap50_95": 0.1721400933324707,
+      "ap50": 0.31416310019745725,
+      "latency_median_ms": 23.33175006788224,
+      "latency_p95_ms": 37.7258300432004,
+      "peak_allocated_bytes": 68922880,
+      "peak_reserved_bytes": 92274688,
+      "cap_hit_images": 2,
+      "training_started": false
+    },
+    {
+      "status": "measured",
+      "model": "yolo26s_finetuned",
+      "inference_size": 1280,
+      "condition": "CLEAN",
+      "images": 24,
+      "config_sha256": "6732107dc13d14a9e8c13c548572899374e4c7c02717ba9351689850e9e10e0c",
+      "checkpoint_sha256": "1b3861902e01416f199f2242cb43618f7680848cabf5f5df9546f2b404f0c488",
+      "artifacts": {
+        "matches.pkl.gz": "daeb7b03f42bee6ac45d52edfb25878ffab2b90f8c499788a64c509fb0afb055",
+        "measurements.csv": "2608a90e8f3a417548380da2d2f3f8945f73a7a240324e49cbd8207fa075389c",
+        "metrics.json": "f2013e972a74462f0903f6cb34f63c4151586e98b4ff979e95d99258a9770823",
+        "predictions.jsonl.gz": "11ca71cd1483b52f0470f35a1d9ca55200c55c7310773eb33b4c957e822cdf22",
+        "telemetry.json": "577e0a3f1aa806ef446a160b06ec0f1dca626ed4a7963651417f01228aab6e7c"
+      },
+      "wall_seconds": 1.8560774000361562,
+      "ap50_95": 0.3179429847948661,
+      "ap50": 0.5146024088945188,
+      "latency_median_ms": 32.700750045478344,
+      "latency_p95_ms": 35.24652507621795,
+      "peak_allocated_bytes": 251828224,
+      "peak_reserved_bytes": 364904448,
+      "cap_hit_images": 2,
+      "training_started": false
+    },
+    {
+      "status": "measured",
+      "model": "yolo26s_finetuned",
+      "inference_size": 640,
+      "condition": "CLEAN",
+      "images": 24,
+      "config_sha256": "6732107dc13d14a9e8c13c548572899374e4c7c02717ba9351689850e9e10e0c",
+      "checkpoint_sha256": "1b3861902e01416f199f2242cb43618f7680848cabf5f5df9546f2b404f0c488",
+      "artifacts": {
+        "matches.pkl.gz": "b532c0b98109f8707300f6e6cc55d8249f0e9f35aefff3060f2e60bf141d911b",
+        "measurements.csv": "64dcbbbe4c5279b7134342a75ef74f1562e548dff07bfb136d299f0ade549c82",
+        "metrics.json": "80b072d16c34dcd18d09f76815f655f66e14cee6d533b97f3b2524a64d19e482",
+        "predictions.jsonl.gz": "aae928e9f2be113a111e5efded8fc65b889b77e4059f2a2052a4cabd586f32ef",
+        "telemetry.json": "85dcebd07340990dc329abe653118827149d2d265ef60555b1d97d960169ed7f"
+      },
+      "wall_seconds": 1.6197425001300871,
+      "ap50_95": 0.2003769699991496,
+      "ap50": 0.34939675191008285,
+      "latency_median_ms": 14.981550048105419,
+      "latency_p95_ms": 21.783719875384115,
+      "peak_allocated_bytes": 117731840,
+      "peak_reserved_bytes": 153092096,
+      "cap_hit_images": 1,
+      "training_started": false
+    },
+    {
+      "status": "measured",
+      "model": "yolo26s_finetuned",
+      "inference_size": 960,
+      "condition": "CLEAN",
+      "images": 24,
+      "config_sha256": "6732107dc13d14a9e8c13c548572899374e4c7c02717ba9351689850e9e10e0c",
+      "checkpoint_sha256": "1b3861902e01416f199f2242cb43618f7680848cabf5f5df9546f2b404f0c488",
+      "artifacts": {
+        "matches.pkl.gz": "e4bf731475e832eb06f7abfe4ecd7d2245cd575a14e3b723fee3d4ca55a16eb5",
+        "measurements.csv": "8538f516128d1b18bba3144983a47f477a51d949c6be32dc8173e083e0929b33",
+        "metrics.json": "6b6a735c1d31feaddf477d23eee3e5c5fe118419eaab9a3da37f9e77db55b929",
+        "predictions.jsonl.gz": "d65ab4812389821cb60a55d1e41121de157a2fb0179024e16dc0c51d3d2cb103",
+        "telemetry.json": "d20b6ab9f368b5de2b437f5cfd1af0316e3eb998636ad0687103d066aadc68c0"
+      },
+      "wall_seconds": 1.5595676999073476,
+      "ap50_95": 0.283694908237576,
+      "ap50": 0.47282290867282994,
+      "latency_median_ms": 18.980950117111206,
+      "latency_p95_ms": 21.191050054039803,
+      "peak_allocated_bytes": 174391808,
+      "peak_reserved_bytes": 218103808,
+      "cap_hit_images": 1,
+      "training_started": false
+    },
+    {
+      "status": "measured",
+      "model": "yolov8n_finetuned",
+      "inference_size": 640,
+      "condition": "CLEAN",
+      "images": 24,
+      "config_sha256": "6732107dc13d14a9e8c13c548572899374e4c7c02717ba9351689850e9e10e0c",
+      "checkpoint_sha256": "4056d477afbe9490d2fd84f11f4ab68e5da04a6b9beda28e1c42cb0794b7cba4",
+      "artifacts": {
+        "matches.pkl.gz": "bacb2c86f7e48103c4b526145370af11aebc0764e59888f9bd9257aa0f60648e",
+        "measurements.csv": "36ef87b414b7911dbb3ae710b3244a8dbe322349d31462ff652ef18b288e07c6",
+        "metrics.json": "f726653418d75fa6af531d4458b0302dae2cef355846c946ff916366b7f31639",
+        "predictions.jsonl.gz": "342dbcaa8274af5c07785fff54b434470dcc5508aa0c1a39a11c622beae3db37",
+        "telemetry.json": "16e0b4fa5d516568e37e5820bcd70ba530de0e857ceb4442b45675c4afde1644"
+      },
+      "wall_seconds": 1.544970199931413,
+      "ap50_95": 0.16783295647982205,
+      "ap50": 0.3025926361108738,
+      "latency_median_ms": 11.611250112764537,
+      "latency_p95_ms": 16.52170993620529,
+      "peak_allocated_bytes": 67808256,
+      "peak_reserved_bytes": 94371840,
+      "cap_hit_images": 3,
+      "training_started": false
+    },
+    {
+      "status": "measured",
+      "model": "yolov8s_finetuned",
+      "inference_size": 1280,
+      "condition": "CLEAN",
+      "images": 24,
+      "config_sha256": "6732107dc13d14a9e8c13c548572899374e4c7c02717ba9351689850e9e10e0c",
+      "checkpoint_sha256": "96c84ece325eccf07edefd231f088f758ba5fa6a75a4b577e8db32a94bfeeb8b",
+      "artifacts": {
+        "matches.pkl.gz": "7368e5a7651e43813598300c2bf204d88f031dcc07cc4a95d4ab53b6d81470ed",
+        "measurements.csv": "8043001b97782fc56a84a7e64f178e8ba913f8cc7b9978eeac71a36cc7ae2b23",
+        "metrics.json": "bff19d5abc802212e38011d9e1d494682ebb22a012bae44803e7dce889a28fe2",
+        "predictions.jsonl.gz": "4961b71016350dbca4a95919abafb1d6902c8e461acb74160124798dd410d817",
+        "telemetry.json": "1976f3877c55af9bd275fa3c2f50653e6ba0b121c971adfe98afe37fd94348ca"
+      },
+      "wall_seconds": 1.9502835001330823,
+      "ap50_95": 0.29892103065431974,
+      "ap50": 0.4905965137173756,
+      "latency_median_ms": 31.0904000652954,
+      "latency_p95_ms": 36.21470493962988,
+      "peak_allocated_bytes": 231520256,
+      "peak_reserved_bytes": 337641472,
+      "cap_hit_images": 3,
+      "training_started": false
+    },
+    {
+      "status": "measured",
+      "model": "yolov8s_finetuned",
+      "inference_size": 640,
+      "condition": "CLEAN",
+      "images": 24,
+      "config_sha256": "6732107dc13d14a9e8c13c548572899374e4c7c02717ba9351689850e9e10e0c",
+      "checkpoint_sha256": "96c84ece325eccf07edefd231f088f758ba5fa6a75a4b577e8db32a94bfeeb8b",
+      "artifacts": {
+        "matches.pkl.gz": "b7f76e48948dffcaa24944732d1597dd215ed2201cc47e06be573cafff301cef",
+        "measurements.csv": "8f8b96c1e2f74d55c05af3a14356d19a22a1b35adb3268fc10e9f7789d75c0e0",
+        "metrics.json": "1fa2056e5cf3f061e6cd8004d5db18770346f28edd2e194ea7d4c251ddd85fa5",
+        "predictions.jsonl.gz": "66850f0a0fcdc4a21539a3fde2406fdc4eee0f3c5727126668c29a40a95c5fb1",
+        "telemetry.json": "a3c954a7c39055323db45f397ac952dae2b2c862d22ba5e0fdb9120f85de3f67"
+      },
+      "wall_seconds": 1.3781957000028342,
+      "ap50_95": 0.20545866089197,
+      "ap50": 0.3541130375154783,
+      "latency_median_ms": 11.692299973219633,
+      "latency_p95_ms": 16.21625500265509,
+      "peak_allocated_bytes": 115951616,
+      "peak_reserved_bytes": 144703488,
+      "cap_hit_images": 1,
+      "training_started": false
+    },
+    {
+      "status": "measured",
+      "model": "yolov8s_finetuned",
+      "inference_size": 960,
+      "condition": "CLEAN",
+      "images": 24,
+      "config_sha256": "6732107dc13d14a9e8c13c548572899374e4c7c02717ba9351689850e9e10e0c",
+      "checkpoint_sha256": "96c84ece325eccf07edefd231f088f758ba5fa6a75a4b577e8db32a94bfeeb8b",
+      "artifacts": {
+        "matches.pkl.gz": "f6b902c975b21f2a40b2c88084202fcd65fda6c92270add158e6238f7d4cb6e8",
+        "measurements.csv": "adb4f56881821434c811cece3b534029e34a1bfae32bcd5e46c1a4351889df7b",
+        "metrics.json": "d02ead3e741f6296f7a17cb66132aa17c341a612d8bb9a93a6fa884ad7517b6a",
+        "predictions.jsonl.gz": "4ff397e04ea47b2d4c2a4fe1e552878a7d5fcac8a323cc8ac010a3f97b8ed1ab",
+        "telemetry.json": "c27252052df47c2bdf6e23071206291e6eb5ae0668cff0682a34e9ae88584ad7"
+      },
+      "wall_seconds": 1.6487008000258356,
+      "ap50_95": 0.27226110078393095,
+      "ap50": 0.46111599354044736,
+      "latency_median_ms": 22.96209998894483,
+      "latency_p95_ms": 26.651135075371712,
+      "peak_allocated_bytes": 164503040,
+      "peak_reserved_bytes": 218103808,
+      "cap_hit_images": 2,
+      "training_started": false
+    }
+  ],
+  "config": {
+    "phase": "pilot",
+    "protocol": "uavres_native10_ignore_union_dense3000_train_quartiles_v1",
+    "frozen_sha256": "02504e24e7881053b20aa18ba17a39e6ec5eceac42c4f89c5555ca17701b752b",
+    "image_ids": [
+      394,
+      248,
+      273,
+      316,
+      516,
+      408,
+      491,
+      391,
+      153,
+      48,
+      47,
+      448,
+      58,
+      284,
+      523,
+      217,
+      95,
+      375,
+      433,
+      159,
+      460,
+      72,
+      175,
+      287
+    ],
+    "models": [
+      "yolo26s_finetuned",
+      "yolov8s_finetuned",
+      "yolo11s_finetuned",
+      "yolov8n_finetuned",
+      "yolo11n_finetuned",
+      "yolo26n_finetuned",
+      "leaf_yolo_n_external"
+    ],
+    "checkpoint_sha256": {
+      "yolo26s_finetuned": "1b3861902e01416f199f2242cb43618f7680848cabf5f5df9546f2b404f0c488",
+      "yolov8s_finetuned": "96c84ece325eccf07edefd231f088f758ba5fa6a75a4b577e8db32a94bfeeb8b",
+      "yolo11s_finetuned": "839a3dcc962f2496777b87b7494b0584a74c940e03f75b7e6a7f699df798e0f1",
+      "yolov8n_finetuned": "4056d477afbe9490d2fd84f11f4ab68e5da04a6b9beda28e1c42cb0794b7cba4",
+      "yolo11n_finetuned": "f7312aa77c948815e719bdf53899b923d594afc5344462198791683a60fb7687",
+      "yolo26n_finetuned": "957ad18b902cc697c4fa1900152917870d61e55494997188790a3321e0c92a87",
+      "leaf_yolo_n_external": "1b1e088578f45ae981d8f3f03900b964b97711ac67ff8088565647cd7fac89e5"
+    },
+    "conditions": [
+      "CLEAN"
+    ],
+    "batch": 1,
+    "precision": "FP32",
+    "conf": 0.001,
+    "nms_iou": 0.7,
+    "max_det": 3000,
+    "max_nms": 30000,
+    "nms_multi_label": true,
+    "square_letterbox": true,
+    "warmups_per_shape": 3,
+    "evaluation_backend": "faster-coco-eval-1.8.1; parity checked against pycocotools",
+    "yolo26_head": "one_to_many_with_class_aware_nms",
+    "max_hours": 16.0,
+    "max_output_gib": 50.0,
+    "source_sha256": {
+      "run_experiment.py": "ef8d17377425f678c44c6c6ec8f5d9c434f35e8148c1618ffb7c381977348f0e",
+      "evaluation.py": "a0f1c513f1cc78aff82dc7696b9c3d9032702e7b40d09a66d61868ee8ce100b6",
+      "prepare_experiment.py": "bf4427db9c748efb2bafb6068230aab60546df6797a8f293617c0de195795a1a",
+      "leaf_adapter.py": "57d98e208dedf25dd50f91b9fe36b08a414f9cf61ba1762098d3950627f15f5f",
+      "new_ieee_protocol.py": "bbaa2344cff0a60e11ec1b985c5c584f5c4a122f43bfa9281e92b3757aa354a8",
+      "new_ieee_predictor.py": "bbb35d44f865400826a282c125be90afdacb3e9adf1094b631b49f8ecef446ae",
+      "new_coco_statistics.py": "a1d097fe1764314874ac99d898318b67a25070bd6ca8b450c5d8b56514e202f9"
+    },
+    "leaf_source_files": [
+      {
+        "name": "SE.py",
+        "path": "models/SE.py",
+        "sha": "e24ed20bc6f18dadb98ed7cbb384c0764d6c222f",
+        "size": 1361,
+        "url": "local:SE.py?ref=main",
+        "html_url": "local:SE.py",
+        "git_url": "local:e24ed20bc6f18dadb98ed7cbb384c0764d6c222f",
+        "download_url": "local:SE.py",
+        "type": "file",
+        "_links": {
+          "self": "local:SE.py?ref=main",
+          "git": "local:e24ed20bc6f18dadb98ed7cbb384c0764d6c222f",
+          "html": "local:SE.py"
+        }
+      },
+      {
+        "name": "__init__.py",
+        "path": "models/__init__.py",
+        "sha": "84952a8167bc2975913a6def6b4f027d566552a9",
+        "size": 6,
+        "url": "local:__init__.py?ref=main",
+        "html_url": "local:__init__.py",
+        "git_url": "local:84952a8167bc2975913a6def6b4f027d566552a9",
+        "download_url": "local:__init__.py",
+        "type": "file",
+        "_links": {
+          "self": "local:__init__.py?ref=main",
+          "git": "local:84952a8167bc2975913a6def6b4f027d566552a9",
+          "html": "local:__init__.py"
+        }
+      },
+      {
+        "name": "attention.py",
+        "path": "models/attention.py",
+        "sha": "16296eb523481eab8932ab33ffe1760aa4518264",
+        "size": 3778,
+        "url": "local:attention.py?ref=main",
+        "html_url": "local:attention.py",
+        "git_url": "local:16296eb523481eab8932ab33ffe1760aa4518264",
+        "download_url": "local:attention.py",
+        "type": "file",
+        "_links": {
+          "self": "local:attention.py?ref=main",
+          "git": "local:16296eb523481eab8932ab33ffe1760aa4518264",
+          "html": "local:attention.py"
+        }
+      },
+      {
+        "name": "common.py",
+        "path": "models/common.py",
+        "sha": "1305ab48b98788b2334c2696e778053e16e7f805",
+        "size": 109635,
+        "url": "local:common.py?ref=main",
+        "html_url": "local:common.py",
+        "git_url": "local:1305ab48b98788b2334c2696e778053e16e7f805",
+        "download_url": "local:common.py",
+        "type": "file",
+        "_links": {
+          "self": "local:common.py?ref=main",
+          "git": "local:1305ab48b98788b2334c2696e778053e16e7f805",
+          "html": "local:common.py"
+        }
+      },
+      {
+        "name": "cooratt.py",
+        "path": "models/cooratt.py",
+        "sha": "f8fec4193ed0d4900c2eb60d37603382034d11fa",
+        "size": 1710,
+        "url": "local:cooratt.py?ref=main",
+        "html_url": "local:cooratt.py",
+        "git_url": "local:f8fec4193ed0d4900c2eb60d37603382034d11fa",
+        "download_url": "local:cooratt.py",
+        "type": "file",
+        "_links": {
+          "self": "local:cooratt.py?ref=main",
+          "git": "local:f8fec4193ed0d4900c2eb60d37603382034d11fa",
+          "html": "local:cooratt.py"
+        }
+      },
+      {
+        "name": "dyhead.py",
+        "path": "models/dyhead.py",
+        "sha": "e34a5c4cdd044b80f3e371a62a4045997e888b92",
+        "size": 8479,
+        "url": "local:dyhead.py?ref=main",
+        "html_url": "local:dyhead.py",
+        "git_url": "local:e34a5c4cdd044b80f3e371a62a4045997e888b92",
+        "download_url": "local:dyhead.py",
+        "type": "file",
+        "_links": {
+          "self": "local:dyhead.py?ref=main",
+          "git": "local:e34a5c4cdd044b80f3e371a62a4045997e888b92",
+          "html": "local:dyhead.py"
+        }
+      },
+      {
+        "name": "experimental.py",
+        "path": "models/experimental.py",
+        "sha": "735d7aa0ebe7dbf3c4b062ebc3858cb5f9ebab40",
+        "size": 10898,
+        "url": "local:experimental.py?ref=main",
+        "html_url": "local:experimental.py",
+        "git_url": "local:735d7aa0ebe7dbf3c4b062ebc3858cb5f9ebab40",
+        "download_url": "local:experimental.py",
+        "type": "file",
+        "_links": {
+          "self": "local:experimental.py?ref=main",
+          "git": "local:735d7aa0ebe7dbf3c4b062ebc3858cb5f9ebab40",
+          "html": "local:experimental.py"
+        }
+      },
+      {
+        "name": "yolo.py",
+        "path": "models/yolo.py",
+        "sha": "3fa44450e9c41c50024ec39349927ae2bbaf1a8a",
+        "size": 57321,
+        "url": "local:yolo.py?ref=main",
+        "html_url": "local:yolo.py",
+        "git_url": "local:3fa44450e9c41c50024ec39349927ae2bbaf1a8a",
+        "download_url": "local:yolo.py",
+        "type": "file",
+        "_links": {
+          "self": "local:yolo.py?ref=main",
+          "git": "local:3fa44450e9c41c50024ec39349927ae2bbaf1a8a",
+          "html": "local:yolo.py"
+        }
+      },
+      {
+        "name": "__init__.py",
+        "path": "utils/__init__.py",
+        "sha": "84952a8167bc2975913a6def6b4f027d566552a9",
+        "size": 6,
+        "url": "local:__init__.py?ref=main",
+        "html_url": "local:__init__.py",
+        "git_url": "local:84952a8167bc2975913a6def6b4f027d566552a9",
+        "download_url": "local:__init__.py",
+        "type": "file",
+        "_links": {
+          "self": "local:__init__.py?ref=main",
+          "git": "local:84952a8167bc2975913a6def6b4f027d566552a9",
+          "html": "local:__init__.py"
+        }
+      },
+      {
+        "name": "activations.py",
+        "path": "utils/activations.py",
+        "sha": "aa3ddf071d28daa3061b6d796cb60cd7a88f557c",
+        "size": 2248,
+        "url": "local:activations.py?ref=main",
+        "html_url": "local:activations.py",
+        "git_url": "local:aa3ddf071d28daa3061b6d796cb60cd7a88f557c",
+        "download_url": "local:activations.py",
+        "type": "file",
+        "_links": {
+          "self": "local:activations.py?ref=main",
+          "git": "local:aa3ddf071d28daa3061b6d796cb60cd7a88f557c",
+          "html": "local:activations.py"
+        }
+      },
+      {
+        "name": "add_nms.py",
+        "path": "utils/add_nms.py",
+        "sha": "0a1f7976a2051d07bb028f9fd68eb52f45234f43",
+        "size": 5616,
+        "url": "local:add_nms.py?ref=main",
+        "html_url": "local:add_nms.py",
+        "git_url": "local:0a1f7976a2051d07bb028f9fd68eb52f45234f43",
+        "download_url": "local:add_nms.py",
+        "type": "file",
+        "_links": {
+          "self": "local:add_nms.py?ref=main",
+          "git": "local:0a1f7976a2051d07bb028f9fd68eb52f45234f43",
+          "html": "local:add_nms.py"
+        }
+      },
+      {
+        "name": "autoanchor.py",
+        "path": "utils/autoanchor.py",
+        "sha": "f491032e53ab43cd81d966d127bd92f9b414b9fe",
+        "size": 7147,
+        "url": "local:autoanchor.py?ref=main",
+        "html_url": "local:autoanchor.py",
+        "git_url": "local:f491032e53ab43cd81d966d127bd92f9b414b9fe",
+        "download_url": "local:autoanchor.py",
+        "type": "file",
+        "_links": {
+          "self": "local:autoanchor.py?ref=main",
+          "git": "local:f491032e53ab43cd81d966d127bd92f9b414b9fe",
+          "html": "local:autoanchor.py"
+        }
+      },
+      {
+        "name": "datasets.py",
+        "path": "utils/datasets.py",
+        "sha": "45a2003412cbb0e98eb06d756e3c264dd9514111",
+        "size": 56263,
+        "url": "local:datasets.py?ref=main",
+        "html_url": "local:datasets.py",
+        "git_url": "local:45a2003412cbb0e98eb06d756e3c264dd9514111",
+        "download_url": "local:datasets.py",
+        "type": "file",
+        "_links": {
+          "self": "local:datasets.py?ref=main",
+          "git": "local:45a2003412cbb0e98eb06d756e3c264dd9514111",
+          "html": "local:datasets.py"
+        }
+      },
+      {
+        "name": "general.py",
+        "path": "utils/general.py",
+        "sha": "df38a7c698287220347d56daa2dc45a18c0a3a67",
+        "size": 50605,
+        "url": "local:general.py?ref=main",
+        "html_url": "local:general.py",
+        "git_url": "local:df38a7c698287220347d56daa2dc45a18c0a3a67",
+        "download_url": "local:general.py",
+        "type": "file",
+        "_links": {
+          "self": "local:general.py?ref=main",
+          "git": "local:df38a7c698287220347d56daa2dc45a18c0a3a67",
+          "html": "local:general.py"
+        }
+      },
+      {
+        "name": "google_utils.py",
+        "path": "utils/google_utils.py",
+        "sha": "f363408e63981702e63dcda189cbc2099d0a9499",
+        "size": 4873,
+        "url": "local:google_utils.py?ref=main",
+        "html_url": "local:google_utils.py",
+        "git_url": "local:f363408e63981702e63dcda189cbc2099d0a9499",
+        "download_url": "local:google_utils.py",
+        "type": "file",
+        "_links": {
+          "self": "local:google_utils.py?ref=main",
+          "git": "local:f363408e63981702e63dcda189cbc2099d0a9499",
+          "html": "local:google_utils.py"
+        }
+      },
+      {
+        "name": "loss.py",
+        "path": "utils/loss.py",
+        "sha": "9111d772f1d5c8bb70a03dc465808e2d44dc5402",
+        "size": 76347,
+        "url": "local:loss.py?ref=main",
+        "html_url": "local:loss.py",
+        "git_url": "local:9111d772f1d5c8bb70a03dc465808e2d44dc5402",
+        "download_url": "local:loss.py",
+        "type": "file",
+        "_links": {
+          "self": "local:loss.py?ref=main",
+          "git": "local:9111d772f1d5c8bb70a03dc465808e2d44dc5402",
+          "html": "local:loss.py"
+        }
+      },
+      {
+        "name": "metrics.py",
+        "path": "utils/metrics.py",
+        "sha": "6d2f53647529ab0fc52f2e69fe2571794b024c94",
+        "size": 9310,
+        "url": "local:metrics.py?ref=main",
+        "html_url": "local:metrics.py",
+        "git_url": "local:6d2f53647529ab0fc52f2e69fe2571794b024c94",
+        "download_url": "local:metrics.py",
+        "type": "file",
+        "_links": {
+          "self": "local:metrics.py?ref=main",
+          "git": "local:6d2f53647529ab0fc52f2e69fe2571794b024c94",
+          "html": "local:metrics.py"
+        }
+      },
+      {
+        "name": "plots.py",
+        "path": "utils/plots.py",
+        "sha": "fdd8d0e853deb228badeeed52fbbe5fb8eb10632",
+        "size": 20921,
+        "url": "local:plots.py?ref=main",
+        "html_url": "local:plots.py",
+        "git_url": "local:fdd8d0e853deb228badeeed52fbbe5fb8eb10632",
+        "download_url": "local:plots.py",
+        "type": "file",
+        "_links": {
+          "self": "local:plots.py?ref=main",
+          "git": "local:fdd8d0e853deb228badeeed52fbbe5fb8eb10632",
+          "html": "local:plots.py"
+        }
+      },
+      {
+        "name": "torch_utils.py",
+        "path": "utils/torch_utils.py",
+        "sha": "1e631b555508457a4944c11a479176463719c0e8",
+        "size": 15467,
+        "url": "local:torch_utils.py?ref=main",
+        "html_url": "local:torch_utils.py",
+        "git_url": "local:1e631b555508457a4944c11a479176463719c0e8",
+        "download_url": "local:torch_utils.py",
+        "type": "file",
+        "_links": {
+          "self": "local:torch_utils.py?ref=main",
+          "git": "local:1e631b555508457a4944c11a479176463719c0e8",
+          "html": "local:torch_utils.py"
+        }
+      }
+    ]
+  }
+}

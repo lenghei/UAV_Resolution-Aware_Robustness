@@ -1,0 +1,100 @@
+{
+  "status": "complete",
+  "training_started": false,
+  "phases": [
+    {
+      "phase": "analysis",
+      "exit_code": 0,
+      "argv": [
+        "python",
+        "-B",
+        "code/analyze_experiment.py",
+        "--run",
+        "<local:20261127T135759441735Z>",
+        "--frozen",
+        "<local:frozen.json>",
+        "--out",
+        "<local:analysis>",
+        "--trusted-local-cache",
+        "--workers",
+        "3",
+        "--max-bootstrap-hours",
+        "2"
+      ],
+      "planned_entry_sha256": "ae229f9fbe7e119296cf333b282b85a704c5e9866b18655face89343c586a032",
+      "executed_entry_sha256": "ae229f9fbe7e119296cf333b282b85a704c5e9866b18655face89343c586a032"
+    },
+    {
+      "phase": "sampling",
+      "exit_code": 0,
+      "argv": [
+        "python",
+        "-B",
+        "code/compare_sampling.py",
+        "--run",
+        "<local:20261127T135759441735Z>",
+        "--grouped",
+        "<local:grouped_metrics.csv.gz>",
+        "--out",
+        "<local:sampling>"
+      ],
+      "planned_entry_sha256": "6df33bee44c55cf381cb20fbb58f8ae25b5369141a49134518fa19d01e2f2049",
+      "executed_entry_sha256": "c8acd2d0b85015895c5e2197a8e112bde01d78ebee6b562ddddac724e23145ee"
+    },
+    {
+      "phase": "pixel_scale",
+      "exit_code": 0,
+      "argv": [
+        "python",
+        "-B",
+        "code/analyze_scale.py",
+        "--run",
+        "<local:20261127T135759441735Z>",
+        "--frozen",
+        "<local:frozen.json>",
+        "--out",
+        "<local:pixel_scale>"
+      ],
+      "planned_entry_sha256": "1e5c45ddad1abd8d107dbaf6e8c7282329d6a6de693b53556afbe13ceeb42410",
+      "executed_entry_sha256": "e057212558baeee8a114dbbcbdf3c23894da8bf21f2f24faf275acbdfce28516"
+    },
+    {
+      "phase": "export",
+      "exit_code": 0,
+      "argv": [
+        "python",
+        "-B",
+        "code/publish_experiment.py",
+        "--run",
+        "<local:20261127T135759441735Z>",
+        "--frozen",
+        "<local:frozen.json>",
+        "--pilot",
+        "<local:20261127T135651092171Z>",
+        "--analysis",
+        "<local:analysis>",
+        "--sampling",
+        "<local:sampling>",
+        "--components",
+        "<local:components>",
+        "--pixel-scale",
+        "<local:pixel_scale>",
+        "--cap-check",
+        "<local:results.json>",
+        "--parity",
+        "<local:accelerated_parity.json>",
+        "--out",
+        "<local:export>"
+      ],
+      "planned_entry_sha256": "11d7fc5edcad82c15fca4a1cb142417270d9c961045d28487f220dea2d4aa844",
+      "executed_entry_sha256": "11d7fc5edcad82c15fca4a1cb142417270d9c961045d28487f220dea2d4aa844"
+    }
+  ],
+  "driver_sha256": "6841371eb7807128ab131994fc119d435ff891cd63cfeab968b260ee27b970a2",
+  "sampling_reused_after_hash_validation": true,
+  "controls_reused_after_hash_validation": true,
+  "analysis_restart": "First statistical attempt stopped for memory scheduling; partial analysis preserved locally; no detector inference repeated for this restart.",
+  "completed_cells": 140,
+  "image_forwards": 76720,
+  "executed_source_note": "Exact local source bytes archived separately; Git normalizes code line endings to LF. This metadata does not claim identical code-byte hashes across working trees."
+}

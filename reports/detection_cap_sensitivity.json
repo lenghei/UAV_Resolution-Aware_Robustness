@@ -1,0 +1,119 @@
+{
+  "status": "complete",
+  "scope": "development pilot only; not full-matrix sensitivity",
+  "frozen_sha256": "02504e24e7881053b20aa18ba17a39e6ec5eceac42c4f89c5555ca17701b752b",
+  "code_sha256": "0bb537f32aaf4eac9828c7c1196fd3a6a65256edb62cd124a95e0b1fe45be32b",
+  "results": [
+    {
+      "model": "yolo26s_finetuned",
+      "inference_size": 640,
+      "images": 24,
+      "raw_cap": 10000,
+      "saturated_images": 0,
+      "maximum_raw_detections": 4066,
+      "metrics": [
+        {
+          "cap": 3000,
+          "ap50_95": 0.2003769699991496,
+          "ap50": 0.34939675191008285,
+          "ar": 0.3769503394574374
+        },
+        {
+          "cap": 10000,
+          "ap50_95": 0.20036928450916838,
+          "ap50": 0.3493744712385747,
+          "ar": 0.37697306673016473
+        }
+      ],
+      "ap_difference_10000_minus_3000": -7.685489981229532e-06
+    },
+    {
+      "model": "yolo26s_finetuned",
+      "inference_size": 1280,
+      "images": 24,
+      "raw_cap": 10000,
+      "saturated_images": 0,
+      "maximum_raw_detections": 5327,
+      "metrics": [
+        {
+          "cap": 3000,
+          "ap50_95": 0.3179429847948661,
+          "ap50": 0.5146024088945188,
+          "ar": 0.5313106993111537
+        },
+        {
+          "cap": 10000,
+          "ap50_95": 0.3179210104925977,
+          "ap50": 0.5145210676651552,
+          "ar": 0.5319912889917434
+        }
+      ],
+      "ap_difference_10000_minus_3000": -2.1974302268412682e-05
+    },
+    {
+      "model": "yolov8s_finetuned",
+      "inference_size": 1280,
+      "images": 24,
+      "raw_cap": 10000,
+      "saturated_images": 0,
+      "maximum_raw_detections": 5707,
+      "metrics": [
+        {
+          "cap": 3000,
+          "ap50_95": 0.29892103065431974,
+          "ap50": 0.4905965137173756,
+          "ar": 0.5189137925424905
+        },
+        {
+          "cap": 10000,
+          "ap50_95": 0.29892890466232774,
+          "ap50": 0.49057000578139215,
+          "ar": 0.5195629079947974
+        }
+      ],
+      "ap_difference_10000_minus_3000": 7.874008008001976e-06
+    },
+    {
+      "model": "leaf_yolo_n_external",
+      "inference_size": 640,
+      "images": 24,
+      "raw_cap": 10000,
+      "saturated_images": 1,
+      "maximum_raw_detections": 10000,
+      "metrics": [
+        {
+          "cap": 3000,
+          "ap50_95": 0.20707090571453104,
+          "ap50": 0.3788571675244574,
+          "ar": 0.4485899193626156
+        },
+        {
+          "cap": 10000,
+          "ap50_95": 0.2073965489264652,
+          "ap50": 0.37918270773882584,
+          "ar": 0.4596179310925061
+        }
+      ],
+      "ap_difference_10000_minus_3000": 0.00032564321193415124
+    }
+  ],
+  "prediction_artifacts": {
+    "leaf_yolo_n_external_640_predictions.jsonl.gz": {
+      "bytes": 2403629,
+      "sha256": "0d675071c5e58a47dcdaad721e7662a04f794a1238d74b9cdec6b58a755500a3"
+    },
+    "yolo26s_finetuned_1280_predictions.jsonl.gz": {
+      "bytes": 991157,
+      "sha256": "7fdaae8772735bea5a84a3391698e99267368a02aeb703dc0c78ab89c6adcca0"
+    },
+    "yolo26s_finetuned_640_predictions.jsonl.gz": {
+      "bytes": 767091,
+      "sha256": "6aed3001a628a6bf8881ba4245351386c5ce723d8ff5aa946faa11b2e7f6d2bd"
+    },
+    "yolov8s_finetuned_1280_predictions.jsonl.gz": {
+      "bytes": 1094079,
+      "sha256": "50b17a00c1090847817b80af22b7835bb24b4b012c87b79f7336b4ec4eb7b105"
+    }
+  },
+  "training_started": false
+}

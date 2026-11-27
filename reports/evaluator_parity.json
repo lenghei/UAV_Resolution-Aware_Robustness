@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "reference": "pycocotools2.0.11",
+  "accelerated": "faster-coco-eval1.8.1",
+  "tolerance": 1e-12,
+  "compared_fields": 10140,
+  "errors": [],
+  "pilot_scope": "13 settings x24 development images; class/size metrics",
+  "frozen_sha256": "02504e24e7881053b20aa18ba17a39e6ec5eceac42c4f89c5555ca17701b752b",
+  "code_sha256": "e822071bf0ae5e20914e566203ffcc8284feb786832d899d53f68b9bbc89a534",
+  "elapsed_seconds": 6.06784539995715
+}

@@ -1,0 +1,53 @@
+features
+	UAVRes
+		mandatory
+			FM_ENV
+				mandatory
+					Illumination
+						alternative
+							S1Native
+							S2BrightContrast
+							S3DarkContrast
+					Temporal
+						alternative
+							T1NoBlur
+							T2Motion7
+							T3Motion21Noise
+			FM_DET
+				mandatory
+					Checkpoint
+						alternative
+							YOLOv8sT1280
+							YOLO11sT1280
+							YOLO26sT1280
+							YOLOv8nT640
+							YOLO11nT640
+							YOLO26nT640
+							LEAFNExternal
+					InferenceResolution
+						alternative
+							Infer640
+							Infer960
+							Infer1280
+					FP32
+					BatchOne
+
+constraints
+	YOLOv8nT640 => Infer640
+	YOLO11nT640 => Infer640
+	YOLO26nT640 => Infer640
+	LEAFNExternal => Infer640
+
+	!(LEAFNExternal & Infer640 & S1Native & T2Motion7)
+	!(YOLO11nT640 & Infer640 & S3DarkContrast & T2Motion7)
+	!(YOLO11sT1280 & Infer640 & S3DarkContrast & T1NoBlur)
+	!(YOLO11sT1280 & Infer960 & S2BrightContrast & T2Motion7)
+	!(YOLO11sT1280 & Infer1280 & S2BrightContrast & T2Motion7)
+	!(YOLO26nT640 & Infer640 & S3DarkContrast & T2Motion7)
+	!(YOLO26sT1280 & Infer640 & S1Native & T2Motion7)
+	!(YOLO26sT1280 & Infer960 & S3DarkContrast & T1NoBlur)
+	!(YOLO26sT1280 & Infer1280 & S1Native & T3Motion21Noise)
+	!(YOLOv8nT640 & Infer640 & S1Native & T2Motion7)
+	!(YOLOv8sT1280 & Infer640 & S2BrightContrast & T3Motion21Noise)
+	!(YOLOv8sT1280 & Infer960 & S3DarkContrast & T3Motion21Noise)
+	!(YOLOv8sT1280 & Infer1280 & S3DarkContrast & T1NoBlur)

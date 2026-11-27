@@ -1,0 +1,13 @@
+{
+  "captured_utc": "2026-11-27T14:27:39.1925685Z",
+  "cpu": {
+    "Name": "AMD Ryzen 9 7940HX with Radeon Graphics        ",
+    "NumberOfCores": 16,
+    "NumberOfLogicalProcessors": 32
+  },
+  "memory_bytes": 33592209408,
+  "gpu_query": "NVIDIA GeForce RTX 4060 Laptop GPU, 595.97, 8188 MiB",
+  "power_scheme": "电源方案 GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (平衡)",
+  "power_scheme_changed_by_experiment": false,
+  "clocks_locked_by_experiment": false
+}

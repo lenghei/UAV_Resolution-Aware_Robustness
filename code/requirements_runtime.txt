@@ -6,6 +6,8 @@ opencv-python==4.11.0.86
 numpy==2.4.6
 PyYAML==6.0.3
 pycocotools==2.0.11
+faster-coco-eval==1.8.1
+albumentations==2.0.8
 matplotlib==3.10.9
 flamapy-fw==2.6.0
 flamapy-fm==2.6.0
