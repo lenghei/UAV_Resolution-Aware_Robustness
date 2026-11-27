@@ -5,8 +5,6 @@
 !/code/
 !/experiments/
 !/reports/
-!/docs/
-!/feature_models/
 
 # Local settings, environments and caches
 .env

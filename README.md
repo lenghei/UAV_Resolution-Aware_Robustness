@@ -12,10 +12,10 @@ performance predictor and configuration recommendations remain pending.
 FlamaPy/UVL supports configuration modeling and experiment sampling.
 Any performance predictor would need to be fitted to measured results.
 
-- [Research plan](docs/research_plan_cn.md) · [Introduction](docs/introduction_draft_cn.md)
-- [Methodology](docs/methodology.md) · [Related work](docs/related_work.md)
-- [Two-week schedule](docs/two_week_schedule.md) · [Feature models](feature_models/constraints.md)
-- [Progress report](reports/01_startup_cn.md)
+Repository: shared code and [UVL models](code/feature_models/),
+[experiments](experiments/) and [compact results](reports/).
+Research drafts, methodological notes and Chinese reports stay outside Git in
+the local project's `datasets/reportcn/` directory.
 
 Local runtime: `../.venv/`. From this repository in PowerShell:
 

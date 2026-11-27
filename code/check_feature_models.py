@@ -24,7 +24,7 @@ def pair_targets(configurations, features):
 def main():
     result = {'versions': {n: metadata.version(n) for n in ['flamapy-fw', 'flamapy-fm', 'flamapy-sat']}, 'models': {}}
     for name, expected in [('fm_env', 9), ('fm_det', 12)]:
-        path = Path(__file__).resolve().parents[1] / 'feature_models' / (name + '.uvl')
+        path = Path(__file__).resolve().parent / 'feature_models' / (name + '.uvl')
         fm = UVLReader(str(path)).transform()
         sat = FmToPysat(fm).transform()
         assert PySATSatisfiable().execute(sat).get_result()
