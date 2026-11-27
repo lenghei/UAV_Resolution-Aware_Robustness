@@ -1,0 +1,16 @@
+features
+	FM_DET
+		mandatory
+			CheckpointFamily
+				alternative
+					YOLOv8
+					YOLO11
+					YOLO26
+					LEAFNExternal
+			InferenceResolution
+				alternative
+					Infer640
+					Infer960
+					Infer1280
+			FP32
+			BatchOne

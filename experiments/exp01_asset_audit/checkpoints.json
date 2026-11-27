@@ -1,0 +1,132 @@
+[
+  {
+    "id": "yolov8s_zero_shot",
+    "exists": true,
+    "sha256": "1f47a78bf100391c2a140b7ac73a1caae18c32779be7d310658112f7ac9aa78a",
+    "training_imgsz": null,
+    "epoch_budget": null,
+    "seed": null,
+    "external": false,
+    "admission": "not_loaded"
+  },
+  {
+    "id": "yolov8s_finetuned",
+    "exists": true,
+    "sha256": "96c84ece325eccf07edefd231f088f758ba5fa6a75a4b577e8db32a94bfeeb8b",
+    "training_imgsz": 1280,
+    "epoch_budget": 100,
+    "seed": 42,
+    "external": false,
+    "admission": "not_loaded"
+  },
+  {
+    "id": "yolo11s_zero_shot",
+    "exists": true,
+    "sha256": "85a76fe86dd8afe384648546b56a7a78580c7cb7b404fc595f97969322d502d5",
+    "training_imgsz": null,
+    "epoch_budget": null,
+    "seed": null,
+    "external": false,
+    "admission": "not_loaded"
+  },
+  {
+    "id": "yolo11s_finetuned",
+    "exists": true,
+    "sha256": "839a3dcc962f2496777b87b7494b0584a74c940e03f75b7e6a7f699df798e0f1",
+    "training_imgsz": 1280,
+    "epoch_budget": 100,
+    "seed": 42,
+    "external": false,
+    "admission": "not_loaded"
+  },
+  {
+    "id": "yolo26s_zero_shot",
+    "exists": true,
+    "sha256": "646f8bc3fe0a656803d95c294f7852321748cb29d13466a1af8862e2db384a1b",
+    "training_imgsz": null,
+    "epoch_budget": null,
+    "seed": null,
+    "external": false,
+    "admission": "not_loaded"
+  },
+  {
+    "id": "yolo26s_finetuned",
+    "exists": true,
+    "sha256": "1b3861902e01416f199f2242cb43618f7680848cabf5f5df9546f2b404f0c488",
+    "training_imgsz": 1280,
+    "epoch_budget": 100,
+    "seed": 42,
+    "external": false,
+    "admission": "not_loaded"
+  },
+  {
+    "id": "yolov8n_zero_shot",
+    "exists": true,
+    "sha256": "f59b3d833e2ff32e194b5bb8e08d211dc7c5bdf144b90d2c8412c47ccfc83b36",
+    "training_imgsz": null,
+    "epoch_budget": null,
+    "seed": null,
+    "external": false,
+    "admission": "not_loaded"
+  },
+  {
+    "id": "yolov8n_finetuned",
+    "exists": true,
+    "sha256": "4056d477afbe9490d2fd84f11f4ab68e5da04a6b9beda28e1c42cb0794b7cba4",
+    "training_imgsz": 640,
+    "epoch_budget": 100,
+    "seed": 42,
+    "external": false,
+    "admission": "not_loaded"
+  },
+  {
+    "id": "yolo11n_zero_shot",
+    "exists": true,
+    "sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+    "training_imgsz": null,
+    "epoch_budget": null,
+    "seed": null,
+    "external": false,
+    "admission": "not_loaded"
+  },
+  {
+    "id": "yolo11n_finetuned",
+    "exists": true,
+    "sha256": "f7312aa77c948815e719bdf53899b923d594afc5344462198791683a60fb7687",
+    "training_imgsz": 640,
+    "epoch_budget": 100,
+    "seed": 42,
+    "external": false,
+    "admission": "not_loaded"
+  },
+  {
+    "id": "yolo26n_zero_shot",
+    "exists": true,
+    "sha256": "9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef",
+    "training_imgsz": null,
+    "epoch_budget": null,
+    "seed": null,
+    "external": false,
+    "admission": "not_loaded"
+  },
+  {
+    "id": "yolo26n_finetuned",
+    "exists": true,
+    "sha256": "957ad18b902cc697c4fa1900152917870d61e55494997188790a3321e0c92a87",
+    "training_imgsz": 640,
+    "epoch_budget": 100,
+    "seed": 42,
+    "external": false,
+    "admission": "not_loaded"
+  },
+  {
+    "id": "leaf_yolo_n_external",
+    "exists": true,
+    "sha256": "1b1e088578f45ae981d8f3f03900b964b97711ac67ff8088565647cd7fac89e5",
+    "training_imgsz": null,
+    "epoch_budget": 766,
+    "seed": null,
+    "external": true,
+    "admission": "implementation_missing"
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "status": "engineering_smoke_only",
+  "run_id": "20261127T122411283742Z",
+  "source_manifest_sha256": "020aad2d10576aef3817409ffb86bbc6762746d0de5ffae5d0e5da1f69880fc0",
+  "source_predictions_sha256": "d98bba8428c7ad598618825a2c6ba9de0aff9f6fd781ea1acef16304dd42bef4",
+  "table_sha256": "102bd579739c16606d0f3590c31679972bc72e34b3edd5cef2d10f868009b4f1",
+  "plot_sha256": "1d3257d571ccd9cdbe4b98ad15c86fb1ccf51d0870ffb3e23620b86f08ac1102",
+  "generator_sha256": "c46f0a73d65de487545a20d3cf0250c8ffe14c874f3f5ba955e7e688c319c5e2",
+  "command": "python -B code/summarize_smoke.py --run <private_run_store>/<run_id>",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "code_sha256_at_execution": "1059b3624397f53a8cb9edcecb52c922245c8c7ffafc02b8dae658267810c810"
+}

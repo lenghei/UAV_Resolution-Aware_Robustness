@@ -1,0 +1,44 @@
+# Public directories are added only when needed.
+/*
+!/README.md
+!/.gitignore
+!/code/
+!/experiments/
+!/reports/
+!/docs/
+!/feature_models/
+
+# Local settings, environments and caches
+.env
+.env.*
+*.local.*
+config.local.yaml
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.idea/
+
+# Weights, source data and full run outputs
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.engine
+*.zip
+*.7z
+*.npy
+*.npz
+*.cache
+*.log
+*.jsonl
+predictions*.json
+*.jpg
+*.jpeg
+*.png
+!/reports/smoke_timing.png
+*.mp4
+local_runs/
+datasets/
+models/
