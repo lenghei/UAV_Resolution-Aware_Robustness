@@ -1,0 +1,39 @@
+features
+	UAVRes
+		mandatory
+			FM_ENV
+				mandatory
+					Illumination
+						alternative
+							S1Native
+							S2BrightContrast
+							S3DarkContrast
+					Temporal
+						alternative
+							T1NoBlur
+							T2Motion7
+							T3Motion21Noise
+			FM_DET
+				mandatory
+					Checkpoint
+						alternative
+							YOLOv8sT1280
+							YOLO11sT1280
+							YOLO26sT1280
+							YOLOv8nT640
+							YOLO11nT640
+							YOLO26nT640
+							LEAFNExternal
+					InferenceResolution
+						alternative
+							Infer640
+							Infer960
+							Infer1280
+					FP32
+					BatchOne
+
+constraints
+	YOLOv8nT640 => Infer640
+	YOLO11nT640 => Infer640
+	YOLO26nT640 => Infer640
+	LEAFNExternal => Infer640

@@ -23,7 +23,19 @@ def pair_targets(configurations, features):
 
 def main():
     result = {'versions': {n: metadata.version(n) for n in ['flamapy-fw', 'flamapy-fm', 'flamapy-sat']}, 'models': {}}
-    for name, expected in [('fm_env', 9), ('fm_det', 12)]:
+    base = Path(__file__).resolve().parent / 'feature_models'
+    # Rebuild the expected joint tree text and verify the committed copy cannot drift.
+    parts = []
+    constraints = []
+    for name in ['fm_env', 'fm_det']:
+        text = (base / (name + '.uvl')).read_text(encoding='utf-8')
+        tree, _, rules = text.partition('\nconstraints\n')
+        body = tree.split('features\n', 1)[1].strip('\n')
+        parts.extend('\t\t' + line for line in body.splitlines() if line.strip())
+        constraints.extend(line for line in rules.splitlines() if line.strip())
+    joint = 'features\n\tUAVRes\n\t\tmandatory\n' + '\n'.join(parts) + '\n\nconstraints\n' + '\n'.join(constraints) + '\n'
+    assert (base / 'fm_joint.uvl').read_text(encoding='utf-8') == joint, 'Joint model is stale'
+    for name, expected in [('fm_env', 9), ('fm_det', 13), ('fm_joint', 117)]:
         path = Path(__file__).resolve().parent / 'feature_models' / (name + '.uvl')
         fm = UVLReader(str(path)).transform()
         sat = FmToPysat(fm).transform()
@@ -40,7 +52,9 @@ def main():
         assert all(frozenset(str(k) for k,v in c.elements.items() if v) in valid for c in sample)
         result['models'][name] = {'sha256': hashlib.sha256(path.read_bytes()).hexdigest(), 'satisfiable': True,
                                   'valid_count': count, 'pairwise_samples': len(sample),
-                                  'signed_pair_targets': len(legal), 'coverage': 1.0}
+                                  'signed_pair_targets': len(legal), 'coverage': 1.0,
+                                  'valid_configurations': [sorted(str(k) for k,v in c.elements.items() if v) for c in all_configs],
+                                  'sample': [sorted(str(k) for k,v in c.elements.items() if v) for c in sample]}
     print(json.dumps(result, indent=2))
 
 

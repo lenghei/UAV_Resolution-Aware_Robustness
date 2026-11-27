@@ -1,0 +1,18 @@
+{
+  "command": "python code/make_figures.py",
+  "source_sha256": {
+    "legacy_metrics.csv.gz": "8f8f135c865bfc8a48b999425821e088301630db9e47e82b225abd42b74fdd18",
+    "core_matrix.csv": "ee64f532f930714598e015b3a3086a45294d0f2f73157d4aae33c62edaa62877",
+    "smoke_measurements.csv": "c818a20c0dc5e77e663bda72bbf7ad2ad90d4117d899fc2d74337dfaf4b50499"
+  },
+  "generator_sha256": "230a0912dadbe1ced49b452a5291edf0f885d4d8783aa258154485a4919cfe4b",
+  "figures": [
+    "historical_corruption_matrix.png",
+    "historical_resolution_gain.png",
+    "historical_clean_corrupt.png",
+    "evidence_coverage.png",
+    "smoke_latency.png",
+    "smoke_memory.png"
+  ],
+  "note": "Historical imports and engineering smoke are separate; no synthetic measurements."
+}

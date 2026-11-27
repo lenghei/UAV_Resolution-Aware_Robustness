@@ -1,0 +1,291 @@
+{
+  "argv": [
+    "local_asset:pilot.py",
+    "--run"
+  ],
+  "config": {
+    "mode": "engineering_smoke_only",
+    "sizes": [
+      640,
+      960,
+      1280
+    ],
+    "batch": 1,
+    "precision": "FP32",
+    "images": 2,
+    "conf": 0.001,
+    "iou": 0.7,
+    "max_det": 500,
+    "warmups_per_shape": 1,
+    "weights": {
+      "yolov8s_finetuned": "96c84ece325eccf07edefd231f088f758ba5fa6a75a4b577e8db32a94bfeeb8b",
+      "yolo11s_finetuned": "839a3dcc962f2496777b87b7494b0584a74c940e03f75b7e6a7f699df798e0f1",
+      "yolo26s_finetuned": "1b3861902e01416f199f2242cb43618f7680848cabf5f5df9546f2b404f0c488"
+    }
+  },
+  "config_sha256": "8d3efef6b55bbd0ed953e61482a471434af678bcb126ca59bf053d3555cb98af",
+  "code_sha256": "1059b3624397f53a8cb9edcecb52c922245c8c7ffafc02b8dae658267810c810",
+  "torch": "2.6.0+cu124",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "vram_total_bytes": 8585216000,
+  "status": "complete_engineering_smoke_only",
+  "inputs": [
+    {
+      "id": "0000001_02999_d_0000005",
+      "image_sha256": "fc80a9305b38af026091cbe0a1d4cfe059964852253b93f01fee17b7443e5514",
+      "annotation_sha256": "cd5967d1704f90113abbe38fdd8255f5c27f0cff10210bb9fad6ee74a9818a54",
+      "native_shape": [
+        1080,
+        1920,
+        3
+      ]
+    },
+    {
+      "id": "0000001_03499_d_0000006",
+      "image_sha256": "e8585cff10c927e5d08c23d46c50c798889d6f8979aa71a56a5b9bb4af628672",
+      "annotation_sha256": "819cdd16aa5a8a0536eb6f08f6e9c2911acb3d0f847d3f90a6d9179725c5fb97",
+      "native_shape": [
+        1080,
+        1920,
+        3
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "model": "yolov8s_finetuned",
+      "image_id": "0000001_02999_d_0000005",
+      "inference_size": 640,
+      "in_memory_pipeline_ms": 9.151700185611844,
+      "stage_ms": {
+        "preprocess": 2.2299999836832285,
+        "inference": 5.696600070223212,
+        "postprocess": 1.0231002233922482
+      },
+      "peak_allocated_bytes": 82339328,
+      "peak_reserved_bytes": 98566144
+    },
+    {
+      "model": "yolov8s_finetuned",
+      "image_id": "0000001_03499_d_0000006",
+      "inference_size": 640,
+      "in_memory_pipeline_ms": 11.02439989335835,
+      "stage_ms": {
+        "preprocess": 2.0073000341653824,
+        "inference": 5.75320003554225,
+        "postprocess": 3.06130014359951
+      },
+      "peak_allocated_bytes": 82339328,
+      "peak_reserved_bytes": 98566144
+    },
+    {
+      "model": "yolov8s_finetuned",
+      "image_id": "0000001_02999_d_0000005",
+      "inference_size": 960,
+      "in_memory_pipeline_ms": 31.9860999006778,
+      "stage_ms": {
+        "preprocess": 3.7855999544262886,
+        "inference": 25.03299992531538,
+        "postprocess": 2.9215000104159117
+      },
+      "peak_allocated_bytes": 130515456,
+      "peak_reserved_bytes": 169869312
+    },
+    {
+      "model": "yolov8s_finetuned",
+      "image_id": "0000001_03499_d_0000006",
+      "inference_size": 960,
+      "in_memory_pipeline_ms": 14.519100077450275,
+      "stage_ms": {
+        "preprocess": 3.938100067898631,
+        "inference": 8.84779985062778,
+        "postprocess": 1.4977001119405031
+      },
+      "peak_allocated_bytes": 130503168,
+      "peak_reserved_bytes": 169869312
+    },
+    {
+      "model": "yolov8s_finetuned",
+      "image_id": "0000001_02999_d_0000005",
+      "inference_size": 1280,
+      "in_memory_pipeline_ms": 26.291299844160676,
+      "stage_ms": {
+        "preprocess": 6.813700078055263,
+        "inference": 16.100799897685647,
+        "postprocess": 2.8121001087129116
+      },
+      "peak_allocated_bytes": 197259776,
+      "peak_reserved_bytes": 289406976
+    },
+    {
+      "model": "yolov8s_finetuned",
+      "image_id": "0000001_03499_d_0000006",
+      "inference_size": 1280,
+      "in_memory_pipeline_ms": 41.39450006186962,
+      "stage_ms": {
+        "preprocess": 6.723999977111816,
+        "inference": 31.9153000600636,
+        "postprocess": 2.5291000492870808
+      },
+      "peak_allocated_bytes": 197247488,
+      "peak_reserved_bytes": 289406976
+    },
+    {
+      "model": "yolo11s_finetuned",
+      "image_id": "0000001_02999_d_0000005",
+      "inference_size": 640,
+      "in_memory_pipeline_ms": 10.514300083741546,
+      "stage_ms": {
+        "preprocess": 2.03000009059906,
+        "inference": 7.282600039616227,
+        "postprocess": 1.0245000012218952
+      },
+      "peak_allocated_bytes": 160444416,
+      "peak_reserved_bytes": 188743680
+    },
+    {
+      "model": "yolo11s_finetuned",
+      "image_id": "0000001_03499_d_0000006",
+      "inference_size": 640,
+      "in_memory_pipeline_ms": 10.887499898672104,
+      "stage_ms": {
+        "preprocess": 2.311999909579754,
+        "inference": 7.288499968126416,
+        "postprocess": 1.1116000823676586
+      },
+      "peak_allocated_bytes": 160432128,
+      "peak_reserved_bytes": 188743680
+    },
+    {
+      "model": "yolo11s_finetuned",
+      "image_id": "0000001_02999_d_0000005",
+      "inference_size": 960,
+      "in_memory_pipeline_ms": 14.463699888437986,
+      "stage_ms": {
+        "preprocess": 3.5990001633763313,
+        "inference": 9.34409978799522,
+        "postprocess": 1.3216000515967607
+      },
+      "peak_allocated_bytes": 216722432,
+      "peak_reserved_bytes": 251658240
+    },
+    {
+      "model": "yolo11s_finetuned",
+      "image_id": "0000001_03499_d_0000006",
+      "inference_size": 960,
+      "in_memory_pipeline_ms": 19.052800023928285,
+      "stage_ms": {
+        "preprocess": 5.210099974647164,
+        "inference": 10.625700000673532,
+        "postprocess": 3.001400036737323
+      },
+      "peak_allocated_bytes": 216710144,
+      "peak_reserved_bytes": 251658240
+    },
+    {
+      "model": "yolo11s_finetuned",
+      "image_id": "0000001_02999_d_0000005",
+      "inference_size": 1280,
+      "in_memory_pipeline_ms": 46.60800006240606,
+      "stage_ms": {
+        "preprocess": 7.469600066542625,
+        "inference": 35.93180002644658,
+        "postprocess": 2.9587000608444214
+      },
+      "peak_allocated_bytes": 293456896,
+      "peak_reserved_bytes": 411041792
+    },
+    {
+      "model": "yolo11s_finetuned",
+      "image_id": "0000001_03499_d_0000006",
+      "inference_size": 1280,
+      "in_memory_pipeline_ms": 25.574600091204047,
+      "stage_ms": {
+        "preprocess": 6.583400070667267,
+        "inference": 17.50250020995736,
+        "postprocess": 1.2882000301033258
+      },
+      "peak_allocated_bytes": 293444608,
+      "peak_reserved_bytes": 411041792
+    },
+    {
+      "model": "yolo26s_finetuned",
+      "image_id": "0000001_02999_d_0000005",
+      "inference_size": 640,
+      "in_memory_pipeline_ms": 12.808800209313631,
+      "stage_ms": {
+        "preprocess": 2.077300101518631,
+        "inference": 9.505300084128976,
+        "postprocess": 1.04160001501441
+      },
+      "peak_allocated_bytes": 199433216,
+      "peak_reserved_bytes": 230686720
+    },
+    {
+      "model": "yolo26s_finetuned",
+      "image_id": "0000001_03499_d_0000006",
+      "inference_size": 640,
+      "in_memory_pipeline_ms": 15.170400030910969,
+      "stage_ms": {
+        "preprocess": 2.0636001136153936,
+        "inference": 9.983399882912636,
+        "postprocess": 2.9412000440061092
+      },
+      "peak_allocated_bytes": 199420928,
+      "peak_reserved_bytes": 230686720
+    },
+    {
+      "model": "yolo26s_finetuned",
+      "image_id": "0000001_02999_d_0000005",
+      "inference_size": 960,
+      "in_memory_pipeline_ms": 14.222200028598309,
+      "stage_ms": {
+        "preprocess": 3.325599944218993,
+        "inference": 9.517099941149354,
+        "postprocess": 1.1944000143557787
+      },
+      "peak_allocated_bytes": 255711232,
+      "peak_reserved_bytes": 293601280
+    },
+    {
+      "model": "yolo26s_finetuned",
+      "image_id": "0000001_03499_d_0000006",
+      "inference_size": 960,
+      "in_memory_pipeline_ms": 25.2551999874413,
+      "stage_ms": {
+        "preprocess": 3.682799870148301,
+        "inference": 18.438200000673532,
+        "postprocess": 2.9269999358803034
+      },
+      "peak_allocated_bytes": 255698944,
+      "peak_reserved_bytes": 293601280
+    },
+    {
+      "model": "yolo26s_finetuned",
+      "image_id": "0000001_02999_d_0000005",
+      "inference_size": 1280,
+      "in_memory_pipeline_ms": 60.53309980779886,
+      "stage_ms": {
+        "preprocess": 7.520199986174703,
+        "inference": 50.868599908426404,
+        "postprocess": 1.8835000228136778
+      },
+      "peak_allocated_bytes": 332773376,
+      "peak_reserved_bytes": 452984832
+    },
+    {
+      "model": "yolo26s_finetuned",
+      "image_id": "0000001_03499_d_0000006",
+      "inference_size": 1280,
+      "in_memory_pipeline_ms": 35.816899966448545,
+      "stage_ms": {
+        "preprocess": 5.900499876588583,
+        "inference": 26.6998999286443,
+        "postprocess": 2.9771002009510994
+      },
+      "peak_allocated_bytes": 332761088,
+      "peak_reserved_bytes": 452984832
+    }
+  ],
+  "training_started": false
+}

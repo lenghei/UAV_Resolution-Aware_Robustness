@@ -5,6 +5,7 @@
 !/code/
 !/experiments/
 !/reports/
+!/.github/
 
 # Local settings, environments and caches
 .env
@@ -36,6 +37,7 @@ predictions*.json
 *.jpeg
 *.png
 !/reports/smoke_timing.png
+!/reports/figures/*.png
 *.mp4
 local_runs/
 datasets/

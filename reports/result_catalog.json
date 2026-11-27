@@ -1,0 +1,69 @@
+{
+  "source_zip_provenance_sha256": "0ca5786cc2edcaef134d8abf992c132918ed5478790760352675b16249b86e96",
+  "historical_rows": 18895,
+  "source_artifacts": 540,
+  "found_source_artifacts": 539,
+  "core_cells": 117,
+  "clean_controls": 13,
+  "historically_reported_core_cells": 81,
+  "smoke_prediction_rows": 18,
+  "large_local_files": 680,
+  "historical_status": "Reported metrics preserved; raw prediction replay and protocol admission pending",
+  "public_files": {
+    "core_matrix.csv": {
+      "bytes": 11279,
+      "sha256": "ee64f532f930714598e015b3a3086a45294d0f2f73157d4aae33c62edaa62877"
+    },
+    "feature_model_validation.json": {
+      "bytes": 57674,
+      "sha256": "23c8eee006e283bd552b9ceb101679d240d8ffb31d55073c68e9165fa9d261df"
+    },
+    "large_artifacts.json": {
+      "bytes": 162396,
+      "sha256": "cee74aeae814e33557b8693d7bfdb174b0e41c093112b9d24461c9aad49cef2a"
+    },
+    "legacy_artifacts.json": {
+      "bytes": 148488,
+      "sha256": "7d495514df5207601d0f747c3cffc2c6ce9ca43405061277870ad60144f5109d"
+    },
+    "legacy_metrics.csv.gz": {
+      "bytes": 314865,
+      "sha256": "8f8f135c865bfc8a48b999425821e088301630db9e47e82b225abd42b74fdd18"
+    },
+    "legacy_source_results.json.gz": {
+      "bytes": 1052682,
+      "sha256": "100a7f21a9041702c4b8d1f5f7fdf5a97986f99c7f63648364ab669174ed2d3f"
+    },
+    "README.md": {
+      "bytes": 1978,
+      "sha256": "8021b1325bb5a4999ff8ca84df83c38903af439cc1f4b49968dd463e7bcb0e09"
+    },
+    "smoke_measurements.csv": {
+      "bytes": 2665,
+      "sha256": "c818a20c0dc5e77e663bda72bbf7ad2ad90d4117d899fc2d74337dfaf4b50499"
+    },
+    "smoke_metrics.csv": {
+      "bytes": 1003,
+      "sha256": "102bd579739c16606d0f3590c31679972bc72e34b3edd5cef2d10f868009b4f1"
+    },
+    "smoke_predictions.jsonl.gz": {
+      "bytes": 326889,
+      "sha256": "4db97b642163629a4196316ee87e08dd656f6ba46d4d345abd1c932a8fecf396"
+    },
+    "smoke_provenance.json": {
+      "bytes": 778,
+      "sha256": "86515659ee37c9511a48e8108d65cc0b41660abc94786b88254d0b114c8706b0"
+    },
+    "smoke_run.json": {
+      "bytes": 9222,
+      "sha256": "10781dd19ebde720633dd74188120afcf253d67af810175abc85e478ac27d289"
+    },
+    "smoke_timing.png": {
+      "bytes": 81769,
+      "sha256": "1d3257d571ccd9cdbe4b98ad15c86fb1ccf51d0870ffb3e23620b86f08ac1102"
+    }
+  },
+  "new_core_completed": 0,
+  "source_metric_values_checked_against_json": 6240,
+  "source_metric_value_mismatches": 0
+}

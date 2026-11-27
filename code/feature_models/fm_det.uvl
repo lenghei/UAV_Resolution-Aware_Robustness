@@ -1,11 +1,14 @@
 features
 	FM_DET
 		mandatory
-			CheckpointFamily
+			Checkpoint
 				alternative
-					YOLOv8
-					YOLO11
-					YOLO26
+					YOLOv8sT1280
+					YOLO11sT1280
+					YOLO26sT1280
+					YOLOv8nT640
+					YOLO11nT640
+					YOLO26nT640
 					LEAFNExternal
 			InferenceResolution
 				alternative
@@ -14,3 +17,9 @@ features
 					Infer1280
 			FP32
 			BatchOne
+
+constraints
+	YOLOv8nT640 => Infer640
+	YOLO11nT640 => Infer640
+	YOLO26nT640 => Infer640
+	LEAFNExternal => Infer640
