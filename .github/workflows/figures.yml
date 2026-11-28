@@ -18,7 +18,11 @@ jobs:
       - run: python -m pip install -r code/requirements_figures.txt
       - run: python -B -m unittest discover -s code -p test_make_figures.py -v
       - run: python -B code/make_figures.py --out generated_figures
+      - run: python -B -m unittest discover -s code -p test_briefing.py -v
+      - run: python -B code/build_briefing.py --out generated_briefing
       - uses: actions/upload-artifact@v4
         with:
           name: figures
-          path: generated_figures/
+          path: |
+            generated_figures/
+            generated_briefing/

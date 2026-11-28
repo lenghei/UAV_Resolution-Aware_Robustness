@@ -1,0 +1,27 @@
+{
+  "status": "complete",
+  "core_degraded": 117,
+  "clean": 13,
+  "component_controls": 10,
+  "focus_slots": 12,
+  "feasible_focus_slots": 8,
+  "unique_focus_configurations": 3,
+  "holdout_tiny_positive": 3,
+  "holdout_all_positive": 3,
+  "input_sha256": {
+    "measured_summary.csv": "48b249e0db1f9d7e728de8bb8b5466255a58d66272fcacb764d4692cd16f6fed",
+    "measured_metrics.csv.gz": "556a4b12c5083751ff1a536c10aba09be35cb8f30414b4ad8c99b45380ba7cdc",
+    "grouped_metrics.csv.gz": "a08e6bfad060c50b603f169e0534e74743c2831665e4d658cb49fc90e72db041"
+  },
+  "protocol": "fit tiny AP strictly > 2/5/8%; maximize fit overall AP among internal configurations with observed full-workload p95 <=100ms; evaluate calibration and holdout unchanged",
+  "interpretation": "Exploratory reuse of existing grouped AP, not new inference, blind validation, training improvement or a deployed per-image router; thresholds nested; baseline remains same condition",
+  "new_gpu_inferences": 0,
+  "new_detector_training": false,
+  "bootstrap_ci_for_directed_comparisons": false,
+  "optional_confirmation_cells": 6,
+  "optional_confirmation_observed_wall_seconds": 226.6553262004163,
+  "versions": {
+    "numpy": "2.4.6",
+    "matplotlib": "3.10.9"
+  }
+}

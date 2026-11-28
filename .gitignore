@@ -43,6 +43,7 @@ predictions*.json
 *.png
 !/reports/smoke_timing.png
 !/reports/figures/*.png
+!/reports/briefing/*.png
 *.mp4
 local_runs/
 datasets/

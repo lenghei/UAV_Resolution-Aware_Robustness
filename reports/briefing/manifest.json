@@ -1,0 +1,16 @@
+{
+  "all_results.csv": "eefddb9b5241f634981c85c5f6f94065be54e31fd150e0c260e54f4216acf13d",
+  "briefing_summary.json": "808fcf6452fa6b3105c8b0f10294ad3dba75da261ec206356ebb330cc0185304",
+  "condition_best.csv": "b2fc8af56e6d968eef334d2c7fdb0d81a9a23a179ae49d7fdb0a19a440f2e70e",
+  "directed_decisions.csv": "565100bf6fea2570382c33e073491487a3a464c08ce52c38d8a62f4a08f3deb8",
+  "directed_size_changes.png": "0f8e62af0d6d898f19d23a10f55aa3757cd227d9fe5231e1438de43bc281fdc2",
+  "directed_validation.csv": "20b0945e75b5999b4d89cdd20ff62b9ec4925095121be5993df62dff730b2f1e",
+  "normal_baseline.csv": "57704573ec8eba320cce8824c01fea91ee0ca1d5a8ab21ab7f66b3dba1ddd8da",
+  "normal_baseline.png": "44878915b686733f301771b2cefdce6f19767fca368ba9a3502ad9b4b08fea12",
+  "resolution_changes.csv": "e917a85d39c6031ff001ccc06db6d7c64f225cade9c748c22b2937e25a3722e9",
+  "size_gains.png": "1260aee03611faf1bd9f5807742e018774e0ecf463337f4081741e7bb3cef4cd",
+  "threshold_availability.png": "508a7954e88f26a5a6f7bc85dc0f67ed0ec0487fa54cdf5ef300fa81d03c25b0",
+  "tiny_threshold_inventory.csv": "0685197f71fbaa9711c7ab1f109824ff30ccb8f02519309ee9cc0de0d511bc66",
+  "top10_ap.csv": "6a844673d2c0762a8ad8e22aa780d89001c171f9d7021e90aafe4427ebe40b66",
+  "top10_tiny.csv": "9b2e8528f6cdb2bfbe0ab61dc30b1d80090a2c27026ba7e68503e043395b9cf2"
+}

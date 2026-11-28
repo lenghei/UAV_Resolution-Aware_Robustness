@@ -16,9 +16,15 @@ bootstrap, effective-pixel recall and offline budget scenarios support analysis.
 ```bash
 python -m pip install -r code/requirements_figures.txt
 python -B code/make_figures.py
+python -B code/build_briefing.py
 ```
 
 Committed numerical data is sufficient: no weights, dataset download or CUDA.
+Advisor tables, AP/tiny top tens, original CLEAN baselines and fit-selected
+retrospective decisions are rebuilt into `reports/briefing/`. Thresholds are
+nested admission rules; held-out results do not guide configuration selection.
+For a local Chinese Word report, install `code/requirements_report.txt` and run
+`python code/build_briefing_docx.py --out <new-local-report.docx>`.
 Figures appear in `reports/figures/`. The **Make figures** push workflow also
 builds them. Manual dispatch requires that workflow on the default branch.
 
